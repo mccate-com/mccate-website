@@ -147,12 +147,13 @@ const builders = {
             <h3>${esc(s.title)}</h3>
             <p>${esc(s.text)}</p>
           </a>`).join('\n');
-    const tiles = (cases.cases || []).slice(0, 4).map(c => `          <a class="tile" href="${urlFor(lang, 'cases')}#${esc(c.id)}" style="background:${artBg(c.art)}">
-            ${caseVisual(c, 'tile')}
-            <div class="cap">
+    const tiles = (cases.cases || []).slice(0, 4).map((c, i) => `          <a class="work w${i % 4}" href="${urlFor(lang, 'cases')}#${esc(c.id)}">
+            <span class="work-img" style="background:${artBg(c.art)}">${caseVisual(c, 'tile')}</span>
+            <span class="work-cap">
+              <span class="no">No. ${String(i + 1).padStart(2, '0')}</span>
               <h3>${esc(c.title)}</h3>
               <p>${esc(c.summary)}</p>
-            </div>
+            </span>
           </a>`).join('\n');
     return `    <div class="cover">
 ${h.hero.image ? `      <img src="${esc(h.hero.image)}" alt="" fetchpriority="high">\n` : ''}      <div class="wrap">
@@ -184,7 +185,7 @@ ${rows}
     <section style="padding-top:0">
       <div class="wrap">
         <p class="kicker">${esc(h.workHeading)}</p>
-        <div class="tiles${(cases.cases || []).slice(0, 4).length === 3 ? ' tiles-3' : ''}">
+        <div class="works">
 ${tiles}
         </div>
         <p class="more"><a href="${urlFor(lang, 'cases')}">${esc(h.allCases)}</a></p>
