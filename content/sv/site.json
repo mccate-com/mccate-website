@@ -1,0 +1,28 @@
+{
+  "brand": "McCate",
+  "founder": "Friso Kater",
+  "email": "info@mccate.com",
+  "phone": "+31 6 11 83 45 23",
+  "phoneRaw": "+31611834523",
+  "linkedin": "https://www.linkedin.com/in/friso-kater-0a3985193/",
+  "location": "Nederländerna",
+  "skip": "Hoppa till innehåll",
+  "tagline": [
+    "Innovera.",
+    "Förtroende.",
+    "Samverkan."
+  ],
+  "nav": {
+    "home": "Hem",
+    "services": "Tjänster",
+    "cases": "Case",
+    "about": "Om mig",
+    "contact": "Kontakt"
+  },
+  "slugs": {
+    "services": "tjanster",
+    "cases": "case",
+    "about": "om-mig",
+    "contact": "kontakt"
+  }
+}

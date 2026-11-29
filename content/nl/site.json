@@ -1,0 +1,28 @@
+{
+  "brand": "McCate",
+  "founder": "Friso Kater",
+  "email": "info@mccate.com",
+  "phone": "+31 6 11 83 45 23",
+  "phoneRaw": "+31611834523",
+  "linkedin": "https://www.linkedin.com/in/friso-kater-0a3985193/",
+  "location": "Nederland",
+  "skip": "Ga naar inhoud",
+  "tagline": [
+    "Innoveren.",
+    "Vertrouwen.",
+    "Verbinden."
+  ],
+  "nav": {
+    "home": "Home",
+    "services": "Diensten",
+    "cases": "Cases",
+    "about": "Over mij",
+    "contact": "Contact"
+  },
+  "slugs": {
+    "services": "diensten",
+    "cases": "cases",
+    "about": "over-mij",
+    "contact": "contact"
+  }
+}

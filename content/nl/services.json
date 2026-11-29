@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Quickscan, beslissingssparring, verbetersprint | McCate",
+    "description": "Drie korte manieren om complexe projecten in beweging te krijgen: quickscan, beslissingssparring en verbetersprint, voor ruimtelijke ontwikkeling en innovatie."
+  },
+  "title": "Diensten",
+  "sub": "Drie korte manieren om in beweging te komen. Elk begint bij de mensen die moeten beslissen.",
+  "image": "",
+  "items": [
+    {
+      "id": "quick-scan",
+      "title": "Quickscan",
+      "text": "In een tot twee weken brengen we in kaart waar je project of proces vastloopt en wat het snelst ruimte maakt. Je krijgt een helder beeld op één pagina en een korte lijst met wat je eerst doet.",
+      "bullets": [
+        "Gesprekken met de betrokkenen",
+        "Overzicht op één pagina van knelpunten en opties",
+        "Aanbevolen eerste stappen, gerangschikt op impact"
+      ]
+    },
+    {
+      "id": "sparring",
+      "title": "Beslissingssparring",
+      "text": "Een sparringpartner voor de mensen die moeten beslissen. We brengen een blik van buiten, vatten het grote plan samen en helpen je de opties af te wegen, met aandacht voor het proces en voor de mensen die het raakt.",
+      "bullets": [
+        "Een beslissing voorbereiden en structureren",
+        "Betrokkenen op één lijn brengen vóór de vergadering",
+        "Een check na afloop van de beslissing"
+      ]
+    },
+    {
+      "id": "sprint",
+      "title": "Verbetersprint",
+      "text": "Als een verbetering niet alleen advies maar ook handen nodig heeft, leiden we een korte sprint met een helder doel en dragen daarna over. Interim management in korte, gerichte vorm.",
+      "bullets": [
+        "Vast doel en vaste duur, meestal vier tot twaalf weken",
+        "De operatie draaiende houden, knelpunten vinden, automatiseren wat zich herhaalt",
+        "Actief in je team, daarna een schone overdracht",
+        "Langere interimopdrachten op aanvraag"
+      ]
+    }
+  ],
+  "cta": "Niet zeker wat past? Beschrijf je situatie en we vertellen wat we als eerste zouden doen."
+}

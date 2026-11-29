@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "Kort, skarp hjälp för komplexa projekt | McCate & Company",
+    "description": "Snabbanalyser, beslutssparring och korta förbättringssprintar för samhällsbyggnad och innovation. Människan i centrum. Nederländerna och Sverige."
+  },
+  "hero": {
+    "lines": [
+      "Kort, skarp",
+      "hjälp för att få",
+      "projekt att",
+      "komma i rörelse."
+    ],
+    "intro": "Snabbanalyser, beslutssparring och korta förbättringssprintar för samhällsbyggnad och innovation. Beslut fattas av människor, så det är där vi börjar.",
+    "button": "Starta ett samtal",
+    "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
+  },
+  "statement": "De flesta projekt fastnar inte på kunskap. De fastnar på oklara val och människor som ännu inte drar åt samma håll. Vi hittar nästa beslut och gör det enkelt att fatta.",
+  "servicesHeading": "Så hjälper vi",
+  "services": [
+    {
+      "anchor": "quick-scan",
+      "title": "Snabbanalys",
+      "text": "En till två veckor. Var fastnar det, vad löser upp mest och vad gör vi först?"
+    },
+    {
+      "anchor": "sparring",
+      "title": "Beslutssparring",
+      "text": "En diskussionspartner för chefer och team som står inför ett svårt val, med blick för både processen och människorna."
+    },
+    {
+      "anchor": "sprint",
+      "title": "Förbättringssprint",
+      "text": "Några veckor, ett tydligt mål, sedan överlämning. Handfast ledarskap utan månader av drift."
+    }
+  ],
+  "workHeading": "Utvalt arbete",
+  "allCases": "Alla case",
+  "mission": "Projekt kommer i rörelse när människor litar på varandra. Det förtroendet bygger vi med tydligt språk och verklig kontakt.",
+  "cta": "Berätta var ditt projekt har fastnat. Vi svarar på klarspråk.",
+  "facts": [
+    {
+      "label": "Fokus",
+      "value": "Samhällsbyggnad och innovation"
+    },
+    {
+      "label": "Var",
+      "value": "Nederländerna och Sverige"
+    },
+    {
+      "label": "Arbetssätt",
+      "value": "Kort, fokuserat, människan först"
+    }
+  ],
+  "feature": {
+    "image": "/images/tua-interior.jpg",
+    "alt": "Visualisering av interiören i den utbyggda universitetskantinan i Apeldoorn",
+    "caption": "Koncept för utbyggnad av en universitetskantin i Apeldoorn, utformat kring ett skyddat träd.",
+    "link": "canteen"
+  }
+}

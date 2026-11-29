@@ -1,0 +1,120 @@
+{
+  "seo": {
+    "title": "Cases: ReCover, TUA Apeldoorn, Qumey, interim management | McCate",
+    "description": "Geselecteerd werk: een circulair model voor medische mondmaskers, uitbreidingsconcepten voor een universiteitskantine in Apeldoorn, een circulair productconcept en interim management voor een bodemonderzoek- en archeologiebedrijf."
+  },
+  "title": "Cases",
+  "sub": "Van een lastige ambitie naar een concreet concept of een rustigere organisatie. Een selectie van recent werk.",
+  "image": "",
+  "labels": {
+    "client": "Opdrachtgever",
+    "challenge": "Uitdaging",
+    "approach": "Aanpak",
+    "result": "Resultaat"
+  },
+  "cases": [
+    {
+      "id": "recover",
+      "title": "ReCover",
+      "summary": "Circulair ontwerp en businessmodel voor medische mondmaskers.",
+      "art": "rings",
+      "image": "",
+      "imageAlt": "",
+      "client": "DSM N.V., met iLINQ en Dijkgraaf Strategisch Advies",
+      "challenge": "In 2020 was de regio afhankelijk van leveranciers van overzee voor beschermingsmiddelen, en lokaal gemaakte mondmaskers waren ontworpen om te worden verbrand, waarmee grote hoeveelheden hoogwaardige, niet-hernieuwbare materialen verloren gingen. Snelheid had het gewonnen van duurzaamheid.",
+      "approach": "Samen met Dutch PPE Solutions (een joint venture van VDL en DSM), het Maasstad Ziekenhuis, Renewi en PreZero brachten we een circulaire waardeketen in kaart. Interviews, brainstorms en co-creatie met ziekenhuismedewerkers toetsten de juridische, medische, ontwerp- en materiaaleisen en definieerden de rollen voor een pilot.",
+      "result": "Een volledig conceptontwerp voor product en waardeketen, een haalbaarheidsanalyse met een visuele pilotroutekaart, geteste strategieën voor ontwerp en recycling en een actieplan voor commercialisatie. Het werk werd de basis voor een Nederlands overheidsaanbestedingsproject.",
+      "gallery": [
+        {
+          "image": "/images/recover-value-chain.png",
+          "alt": "De circulaire waardeketen voor medische mondmaskers",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/recover-mask-design.png",
+          "alt": "Ontwerp voor comfort, veiligheid en recycling",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/recover-hospital-flow.png",
+          "alt": "Gebruikte producten veilig inzamelen in het ziekenhuis",
+          "fit": "contain"
+        }
+      ],
+      "logos": [
+        {
+          "image": "/images/logo-dutch-ppe.jpg",
+          "alt": "Dutch PPE Solutions"
+        },
+        {
+          "image": "/images/logo-maasstad.png",
+          "alt": "Maasstad Ziekenhuis"
+        },
+        {
+          "image": "/images/logo-prezero.png",
+          "alt": "PreZero"
+        }
+      ]
+    },
+    {
+      "id": "canteen",
+      "title": "Universiteitskantine",
+      "summary": "Een glazen uitbreiding voor een universiteitskantine, gebouwd rond een boom die moest blijven.",
+      "art": "plan",
+      "image": "/images/tua-exterior.jpg",
+      "imageAlt": "Weergave van de glazen uitbreiding bij de Theologische Universiteit Apeldoorn, met houten lamellen en een bakstenen schoorsteen",
+      "client": "Theologische Universiteit Apeldoorn (TUA)",
+      "challenge": "De kantine van de universiteit moest groeien, maar de locatie liet weinig ruimte: een beschermde boom mocht niet worden aangetast en de kavel was krap. Standaardoplossingen pasten niet.",
+      "approach": "We zochten naar wat de locatie wél toeliet en ontwikkelden drie verschillende concepten. Het concept dat we verder uitwerkten is een lichte glazen uitbreiding met een dak dat over de boom heen spant. Samen met Wouter Meijer presenteerden we de concepten aan de gemeente, ondersteunden we de eerste stappen richting een vergunning en presenteerden we de plannen aan de buurt.",
+      "result": "Een positieve ontvangst door de gemeente en de buurt. De universiteit is nu bezig geld op te halen om het plan te realiseren.",
+      "gallery": [
+        {
+          "image": "/images/tua-entrance.jpg",
+          "alt": "Entree van de uitbreiding"
+        },
+        {
+          "image": "/images/tua-interior.jpg",
+          "alt": "Interieur met lange tafels en een bakstenen muur"
+        },
+        {
+          "image": "/images/tua-interior-2.jpg",
+          "alt": "Interieur met zicht op de bar"
+        },
+        {
+          "image": "/images/tua-evening.jpg",
+          "alt": "De uitbreiding in de avond"
+        }
+      ]
+    },
+    {
+      "id": "qumey",
+      "title": "Qumey",
+      "summary": "Conceptontwerp voor een nieuw circulair productaanbod.",
+      "art": "bars",
+      "image": "/images/9c3ad9e4557b4f0d99b94f5e44e3a3c6.jpg",
+      "imageAlt": "3D-impressie van het circulaire productaanbod van Qumey",
+      "client": "Qumey Metaalindustrie B.V.",
+      "challenge": "Qumey wilde aan stakeholders en de sector laten zien hoe het nieuwe circulaire productaanbod eruit kon zien.",
+      "approach": "We definieerden en prioriteerden samen met Qumey de belangrijkste ontwerpcriteria, maakten een eerste digitaal concept en verfijnden ontwerp en verhaal in online feedbacksessies.",
+      "result": "Eén conceptueel beeld dat de verschillende ontwerpen, het duurzaamheidsverhaal en de unieke kenmerken laat zien en Qumey helpt de productvisie uit te dragen.",
+      "logos": [
+        {
+          "image": "/images/logo-qumey.png",
+          "alt": "Qumey Metaal"
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "Interim management",
+      "summary": "Een bodemonderzoek- en archeologiebedrijf draaiende houden en het daarna beter laten draaien.",
+      "art": "flow",
+      "image": "/images/interim-management.svg",
+      "imageAlt": "Illustratie: verwarde lijnen gaan door een poort en komen als nette parallelle lijnen naar buiten",
+      "client": "Bodemonderzoek- en archeologiebedrijf, Amersfoort (lopend)",
+      "challenge": "Na zeven jaar vertrok de manager. De organisatie moest blijven draaien, terwijl nog niemand wist waar de processen kwetsbaar waren.",
+      "approach": "Ingestapt om de operatie draaiende te houden en daarna structuur gebracht in de processen. Eerst de knelpunten blootgelegd, nu automatiseren we het repeterende werk waar mogelijk.",
+      "result": "Continuïteit tijdens de overdracht, duidelijkere processen en minder handwerk, met de volgende verbeteringen al onderweg."
+    }
+  ]
+}

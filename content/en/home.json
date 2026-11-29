@@ -10,7 +10,7 @@
       "projects",
       "moving."
     ],
-    "intro": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation. Decisions are made by people. We start there.",
+    "intro": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation. Decisions are made by people, so we start there.",
     "button": "Start a conversation",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -20,21 +20,41 @@
     {
       "anchor": "quick-scan",
       "title": "Quick scan",
-      "text": "One to two weeks. Where does it stall, what fixes the most, and what do you do first?"
+      "text": "One to two weeks. Where does it stall, what unblocks the most, and what do we do first?"
     },
     {
       "anchor": "sparring",
       "title": "Decision sparring",
-      "text": "A sounding board for directors and teams facing hard choices, with an eye for both process and people."
+      "text": "A sounding board for directors and teams facing a hard choice, with an eye for both the process and the people."
     },
     {
       "anchor": "sprint",
       "title": "Improvement sprint",
-      "text": "A few weeks, a clear goal, then handover. Interim leadership without months of operations."
+      "text": "A few weeks, a clear goal, then handover. Hands-on leadership without months of operations."
     }
   ],
   "workHeading": "Selected work",
   "allCases": "All cases",
-  "mission": "Decisions are made by people. We start there, with trust, clear language and connection at the heart of the process.",
-  "cta": "Tell us where your project is stuck. We reply in plain language."
+  "mission": "Projects move when people trust each other. We build that trust with clear language and real connection.",
+  "cta": "Tell us where your project is stuck. We reply in plain language.",
+  "facts": [
+    {
+      "label": "Focus",
+      "value": "Spatial development and innovation"
+    },
+    {
+      "label": "Where",
+      "value": "The Netherlands and Sweden"
+    },
+    {
+      "label": "Approach",
+      "value": "Short, focused, people first"
+    }
+  ],
+  "feature": {
+    "image": "/images/tua-interior.jpg",
+    "alt": "Render of the interior of the extended university canteen in Apeldoorn",
+    "caption": "Concept for the extension of a university canteen in Apeldoorn, designed around a protected tree.",
+    "link": "canteen"
+  }
 }

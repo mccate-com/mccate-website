@@ -75,6 +75,7 @@ function layout(lang, key, bodyHtml) {
     url: BASE + '/', description: seo.description, founder: { '@type': 'Person', name: site.founder },
     areaServed: ['NL', 'SE'], telephone: site.phoneRaw, email: site.email
   })}</script>` : '';
+  const light = /<div class="band">\s*<div class="wrap">/.test(bodyHtml);
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -89,10 +90,15 @@ ${alts}
   <meta property="og:title" content="${esc(seo.title)}">
   <meta property="og:description" content="${esc(seo.description)}">
   <meta property="og:url" content="${self}">
+  <meta property="og:image" content="${BASE}/images/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${BASE}/images/og.jpg">
+  <meta name="theme-color" content="#e0241b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">${jsonld}
 </head>
-<body>
+<body${light ? ' class="light"' : ''}>
   <a class="skip" href="#main">${esc(site.skip)}</a>
   <header class="hdr">
     <div class="wrap">
@@ -111,6 +117,10 @@ ${bodyHtml}
   <footer class="site-footer">
     <div class="wrap">
       <p class="tagline">${site.tagline.map(esc).join('<br>')}</p>
+      <nav class="foot-nav" aria-label="Footer">
+        ${PAGES.map(k => `<a href="${urlFor(lang, k)}">${esc(site.nav[k])}</a>`).join('\n        ')}
+        <a href="${esc(site.linkedin)}" rel="noopener">LinkedIn</a>
+      </nav>
       <p>${esc(site.brand)} &amp; Company<br>${esc(site.location)}<br><a href="mailto:${esc(site.email)}">${esc(site.email)}</a><br><a href="tel:${esc(site.phoneRaw)}">${esc(site.phone)}</a></p>
       <p class="fine">&copy; ${new Date().getFullYear()} ${esc(site.brand)} &amp; Company</p>
     </div>
@@ -170,10 +180,15 @@ ${lines}
     <section>
       <div class="wrap">
         <p class="statement">${esc(h.statement)}</p>
-      </div>
+${(h.facts || []).length ? `        <dl class="facts">\n${h.facts.map(f => `          <div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('\n')}\n        </dl>\n` : ''}      </div>
     </section>
 
-    <section style="padding-top:0">
+${h.feature && h.feature.image ? `    <figure class="bleed">
+      <a href="${urlFor(lang, 'cases')}#${esc(h.feature.link || '')}"><img src="${esc(h.feature.image)}" alt="${esc(h.feature.alt || '')}" loading="lazy"></a>
+      <figcaption class="wrap">${esc(h.feature.caption || '')}</figcaption>
+    </figure>
+
+` : ''}    <section style="padding-top:0">
       <div class="wrap">
         <p class="kicker">${esc(h.servicesHeading)}</p>
         <div class="index">
@@ -315,8 +330,10 @@ for (const lang of LANGS) {
 const copy = (src, dst) => { if (fs.existsSync(src)) fs.cpSync(src, dst, { recursive: true }); };
 copy(path.join(ROOT, 'style.css'), path.join(OUT, 'style.css'));
 copy(path.join(ROOT, 'images'), path.join(OUT, 'images'));
+copy(path.join(ROOT, 'fonts'), path.join(OUT, 'fonts'));
 copy(path.join(ROOT, 'admin'), path.join(OUT, 'admin'));
 copy(path.join(ROOT, 'robots.txt'), path.join(OUT, 'robots.txt'));
+copy(path.join(ROOT, 'favicon.svg'), path.join(OUT, 'favicon.svg'));
 copy(path.join(ROOT, '_redirects'), path.join(OUT, '_redirects'));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);

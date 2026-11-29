@@ -1,0 +1,120 @@
+{
+  "seo": {
+    "title": "Case: ReCover, TUA Apeldoorn, Qumey, interimsledning | McCate",
+    "description": "Utvalda uppdrag: en cirkulär modell för medicinska munskydd, utbyggnadskoncept för en universitetskantin i Apeldoorn, ett cirkulärt produktkoncept och interimsledning för ett företag inom markundersökning och arkeologi."
+  },
+  "title": "Case",
+  "sub": "Från en svår ambition till ett konkret koncept eller en lugnare organisation. Ett urval av senaste arbetet.",
+  "image": "",
+  "labels": {
+    "client": "Uppdragsgivare",
+    "challenge": "Utmaning",
+    "approach": "Arbetssätt",
+    "result": "Resultat"
+  },
+  "cases": [
+    {
+      "id": "recover",
+      "title": "ReCover",
+      "summary": "Cirkulär design och affärsmodell för medicinska munskydd.",
+      "art": "rings",
+      "image": "",
+      "imageAlt": "",
+      "client": "DSM N.V., tillsammans med iLINQ och Dijkgraaf Strategisch Advies",
+      "challenge": "År 2020 var regionen beroende av leverantörer utomlands för skyddsutrustning, och lokalt tillverkade munskydd var utformade för förbränning, vilket förstörde stora mängder högvärdigt, icke förnybart material. Snabbhet hade gått före hållbarhet.",
+      "approach": "Tillsammans med Dutch PPE Solutions (ett joint venture mellan VDL och DSM), Maasstad sjukhus, Renewi och PreZero kartlade vi en cirkulär värdekedja. Intervjuer, brainstormar och samskapande med sjukhuspersonal prövade de juridiska, medicinska, designmässiga och materialmässiga kraven och definierade roller för en pilot.",
+      "result": "En komplett konceptdesign för produkt och värdekedja, en genomförbarhetsbedömning med en visuell pilotplan, testade strategier för design och återvinning samt en handlingsplan för kommersialisering. Arbetet blev underlag för ett nederländskt statligt upphandlingsprojekt.",
+      "gallery": [
+        {
+          "image": "/images/recover-value-chain.png",
+          "alt": "Den cirkulära värdekedjan för medicinska munskydd",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/recover-mask-design.png",
+          "alt": "Design för komfort, säkerhet och återvinning",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/recover-hospital-flow.png",
+          "alt": "Säker insamling av använda produkter på sjukhuset",
+          "fit": "contain"
+        }
+      ],
+      "logos": [
+        {
+          "image": "/images/logo-dutch-ppe.jpg",
+          "alt": "Dutch PPE Solutions"
+        },
+        {
+          "image": "/images/logo-maasstad.png",
+          "alt": "Maasstad Ziekenhuis"
+        },
+        {
+          "image": "/images/logo-prezero.png",
+          "alt": "PreZero"
+        }
+      ]
+    },
+    {
+      "id": "canteen",
+      "title": "Universitetskantin",
+      "summary": "En glasutbyggnad av en universitetskantin, byggd kring ett träd som fick stå kvar.",
+      "art": "plan",
+      "image": "/images/tua-exterior.jpg",
+      "imageAlt": "Visualisering av glasutbyggnaden vid Theologische Universiteit Apeldoorn, med träribbor och en tegelskorsten",
+      "client": "Theologische Universiteit Apeldoorn (TUA)",
+      "challenge": "Universitetets kantin behövde växa, men tomten lämnade lite utrymme: ett skyddat träd fick inte röras och tomten var smal. Standardlösningar passade inte.",
+      "approach": "Vi letade efter vad platsen faktiskt tillät och utvecklade tre olika koncept. Konceptet vi arbetade vidare med är en lätt glasutbyggnad med ett tak som spänner över trädet. Tillsammans med Wouter Meijer presenterade vi koncepten för kommunen, stöttade de första stegen mot ett bygglov och presenterade planerna för grannarna.",
+      "result": "Ett positivt mottagande från kommunen och grannarna. Universitetet samlar nu in pengar för att genomföra planen.",
+      "gallery": [
+        {
+          "image": "/images/tua-entrance.jpg",
+          "alt": "Entré till utbyggnaden"
+        },
+        {
+          "image": "/images/tua-interior.jpg",
+          "alt": "Interiör med långa bord och en tegelvägg"
+        },
+        {
+          "image": "/images/tua-interior-2.jpg",
+          "alt": "Interiör med utsikt mot baren"
+        },
+        {
+          "image": "/images/tua-evening.jpg",
+          "alt": "Utbyggnaden på kvällen"
+        }
+      ]
+    },
+    {
+      "id": "qumey",
+      "title": "Qumey",
+      "summary": "Konceptdesign för ett nytt cirkulärt produktsortiment.",
+      "art": "bars",
+      "image": "/images/9c3ad9e4557b4f0d99b94f5e44e3a3c6.jpg",
+      "imageAlt": "3D-illustration av Qumeys cirkulära produktsortiment",
+      "client": "Qumey Metaalindustrie B.V.",
+      "challenge": "Qumey ville visa intressenter och branschen hur det nya cirkulära produktsortimentet kunde se ut.",
+      "approach": "Vi definierade och prioriterade de viktigaste designkriterierna tillsammans med Qumey, tog fram ett första digitalt koncept och finslipade design och berättelse i digitala återkopplingssessioner.",
+      "result": "En konceptbild som visar de olika designerna, hållbarhetsberättelsen och de unika egenskaperna, och som hjälper Qumey att kommunicera sin produktvision.",
+      "logos": [
+        {
+          "image": "/images/logo-qumey.png",
+          "alt": "Qumey Metaal"
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "Interimsledning",
+      "summary": "Att hålla ett företag inom markundersökning och arkeologi igång, och sedan få det att fungera bättre.",
+      "art": "flow",
+      "image": "/images/interim-management.svg",
+      "imageAlt": "Illustration: trassliga linjer passerar en port och kommer ut som prydliga parallella linjer",
+      "client": "Företag inom markundersökning och arkeologi, Amersfoort (pågående)",
+      "challenge": "Efter sju år lämnade chefen. Organisationen måste fortsätta fungera medan ingen ännu visste var processerna var sköra.",
+      "approach": "Klev in för att hålla verksamheten igång och skapade sedan struktur i processerna. Lade först fram flaskhalsarna och automatiserar nu det repetitiva arbetet där det går.",
+      "result": "Kontinuitet genom övergången, tydligare processer och mindre manuellt arbete, med nästa förbättringar redan på gång."
+    }
+  ]
+}

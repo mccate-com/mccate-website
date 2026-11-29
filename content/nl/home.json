@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "Korte, scherpe hulp voor complexe projecten | McCate & Company",
+    "description": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie. De mens centraal. Nederland en Zweden."
+  },
+  "hero": {
+    "lines": [
+      "Korte, scherpe",
+      "hulp om projecten",
+      "in beweging",
+      "te krijgen."
+    ],
+    "intro": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie. Beslissingen worden door mensen genomen, dus daar beginnen we.",
+    "button": "Start een gesprek",
+    "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
+  },
+  "statement": "De meeste projecten lopen niet vast op kennis. Ze lopen vast op onduidelijke keuzes en mensen die nog niet op één lijn zitten. We zoeken de volgende beslissing en maken die makkelijk om te nemen.",
+  "servicesHeading": "Hoe we helpen",
+  "services": [
+    {
+      "anchor": "quick-scan",
+      "title": "Quickscan",
+      "text": "Een tot twee weken. Waar loopt het vast, wat lost het meeste op en wat doen we eerst?"
+    },
+    {
+      "anchor": "sparring",
+      "title": "Beslissingssparring",
+      "text": "Een sparringpartner voor directeuren en teams die voor een lastige keuze staan, met oog voor zowel het proces als de mensen."
+    },
+    {
+      "anchor": "sprint",
+      "title": "Verbetersprint",
+      "text": "Een paar weken, een helder doel, dan overdracht. Hands-on leiding zonder maandenlang operationeel werk."
+    }
+  ],
+  "workHeading": "Geselecteerd werk",
+  "allCases": "Alle cases",
+  "mission": "Projecten komen in beweging als mensen elkaar vertrouwen. Dat vertrouwen bouwen we op met heldere taal en echte verbinding.",
+  "cta": "Vertel ons waar je project vastloopt. We antwoorden in heldere taal.",
+  "facts": [
+    {
+      "label": "Focus",
+      "value": "Ruimtelijke ontwikkeling en innovatie"
+    },
+    {
+      "label": "Waar",
+      "value": "Nederland en Zweden"
+    },
+    {
+      "label": "Aanpak",
+      "value": "Kort, gericht, mens voorop"
+    }
+  ],
+  "feature": {
+    "image": "/images/tua-interior.jpg",
+    "alt": "Weergave van het interieur van de uitgebreide universiteitskantine in Apeldoorn",
+    "caption": "Concept voor de uitbreiding van een universiteitskantine in Apeldoorn, ontworpen rond een beschermde boom.",
+    "link": "canteen"
+  }
+}
