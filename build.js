@@ -95,7 +95,6 @@ ${alts}
   <meta name="twitter:image" content="${BASE}/images/og.jpg">
   <meta name="theme-color" content="#e0241b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">${jsonld}
 </head>
 <body${light ? ' class="light"' : ''}>
@@ -330,7 +329,6 @@ for (const lang of LANGS) {
 const copy = (src, dst) => { if (fs.existsSync(src)) fs.cpSync(src, dst, { recursive: true }); };
 copy(path.join(ROOT, 'style.css'), path.join(OUT, 'style.css'));
 copy(path.join(ROOT, 'images'), path.join(OUT, 'images'));
-copy(path.join(ROOT, 'fonts'), path.join(OUT, 'fonts'));
 copy(path.join(ROOT, 'admin'), path.join(OUT, 'admin'));
 copy(path.join(ROOT, 'robots.txt'), path.join(OUT, 'robots.txt'));
 copy(path.join(ROOT, 'favicon.svg'), path.join(OUT, 'favicon.svg'));

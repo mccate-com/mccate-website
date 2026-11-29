@@ -287,23 +287,7 @@ section:nth-of-type(1) .statement::before { content: ""; display: block; width: 
 .foot-nav a:hover { color: var(--red); }
 @media (max-width: 700px) { .facts { grid-template-columns: 1fr; } .facts div { padding-bottom: 14px; border-bottom: 1px solid var(--line); } }
 
-/* ===== Style pass: serif voice, lighter bands, more image ===== */
-@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-:root { --serif: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
-
-.statement, .index-row h3, .svc h2, .work h3, .case-big h2, .profile h2, .facts dd { font-family: var(--serif); font-weight: 400; font-synthesis: none; letter-spacing: -0.01em; }
-.statement { font-size: clamp(2.5rem, 6.2vw, 5.8rem); line-height: 1; max-width: 16em; }
-section:nth-of-type(1) .statement { font-weight: 400; font-size: clamp(2.5rem, 6.2vw, 5.8rem); line-height: 1; letter-spacing: -0.015em; max-width: 15em; }
-.mission .statement { font-weight: 400; font-size: clamp(2.4rem, 5.8vw, 5.2rem); max-width: 15em; }
-.index-row h3 { font-size: clamp(2.6rem, 5.8vw, 5.2rem); line-height: .95; }
-.svc h2 { font-size: clamp(2.8rem, 6vw, 5.4rem); line-height: .95; }
-.work h3 { font-size: clamp(2.1rem, 3.8vw, 3.5rem); line-height: .95; }
-.case-big h2 { font-size: clamp(3rem, 6.4vw, 5.8rem); line-height: .93; }
-.profile h2 { font-size: clamp(3rem, 6vw, 5.4rem); line-height: .95; }
-.facts dd { font-size: clamp(1.4rem, 2.3vw, 2rem); line-height: 1.1; }
-.statement em, .work h3 em { font-style: italic; }
-
+/* ===== Style pass ===== */
 /* Light bands on subpages: white, big black title, red rule */
 body.light .hdr, body.light .hdr .brand, body.light .nav a { color: var(--ink); }
 body.light .nav a:hover { border-bottom-color: var(--red); }
@@ -338,3 +322,82 @@ body.light .hdr :focus-visible { outline-color: var(--red); }
   .index-row { grid-template-columns: 1fr; }
   .index-row p { align-self: start; }
 }
+
+
+/* ===== Calm / luxury pass: Helvetica, narrower column, lots of white ===== */
+:root { --max: 1240px; --gutter: clamp(24px, 9vw, 150px); }
+section { padding: clamp(96px, 14vw, 220px) 0; }
+
+/* Quiet typography: lighter weights, smaller sizes, narrow measures */
+.statement, section:nth-of-type(1) .statement, .mission .statement {
+  font-family: var(--head); font-weight: 500; font-size: clamp(1.7rem, 3.4vw, 3.1rem);
+  line-height: 1.22; letter-spacing: -0.02em; max-width: 19em;
+}
+section:nth-of-type(1) .statement::before { width: 48px; height: 3px; margin-bottom: clamp(28px, 3.5vw, 48px); }
+.mission .statement::before { font-family: var(--head); font-size: 3em; height: .45em; }
+.index-row h3, .svc h2, .work h3, .case-big h2, .profile h2, .facts dd { font-family: var(--head); font-synthesis: auto; }
+.index-row h3 { font-size: clamp(1.7rem, 3.2vw, 2.8rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; }
+.svc h2 { font-size: clamp(1.9rem, 3.6vw, 3.2rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; }
+.work h3 { font-size: clamp(1.4rem, 2.2vw, 2rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+.case-big h2 { font-size: clamp(2.2rem, 4.4vw, 4rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+.profile h2 { font-size: clamp(2.2rem, 4.4vw, 3.8rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+.facts dd { font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; }
+.kicker { margin-bottom: clamp(40px, 5vw, 72px); }
+.kicker::after { background: var(--line); }
+.facts { border-top-color: var(--line); margin-top: clamp(64px, 8vw, 120px); }
+
+/* Offset content so pages do not fill the full width */
+@media (min-width: 900px) {
+  .statement, .facts, .index, .works, .more, .cta-line, .cta-sub, .contact-list, .svc, .case-big, .profile { margin-left: 16.66%; }
+  .kicker { margin-left: 16.66%; }
+  section:nth-of-type(1) .statement { margin-left: 16.66%; }
+  .mission .statement { margin-left: 16.66%; }
+}
+.index, .svc { border-color: var(--line); }
+.svc, .case-big { border-top-color: var(--line); }
+.index-row { padding: clamp(32px, 4vw, 56px) 0; }
+
+/* Work grid: smaller images, big gaps */
+.works { gap: clamp(72px, 10vw, 160px) clamp(16px, 2vw, 32px); }
+.work.w0 { grid-column: 1 / span 6; }
+.work.w1 { grid-column: 8 / span 5; margin-top: clamp(60px, 14vw, 220px); }
+.work.w2 { grid-column: 2 / span 5; }
+.work.w3 { grid-column: 8 / span 5; margin-top: clamp(60px, 14vw, 220px); }
+.work-img, .work.w1 .work-img, .work.w2 .work-img { aspect-ratio: 4 / 5; }
+.work.w0 .work-img { aspect-ratio: 5 / 4; }
+.work p { font-size: .98rem; }
+
+/* Feature image: inset, not full-bleed */
+.bleed { margin: 0 auto clamp(96px, 14vw, 220px); max-width: var(--max); padding: 0 var(--gutter); }
+.bleed a { width: 66%; margin-left: auto; }
+.bleed img { height: auto; aspect-ratio: 3 / 2; }
+.bleed figcaption { width: 66%; margin-left: auto; padding: 14px 0 0; max-width: none; }
+
+/* Subpage titles: quieter */
+.band:not(:has(> img)) { min-height: 46svh; }
+.band:not(:has(> img)) .wrap { padding-top: 170px; padding-bottom: clamp(56px, 8vw, 120px); }
+.band:not(:has(> img)) h1 { font-size: clamp(2.8rem, 8vw, 7rem); font-weight: 700; letter-spacing: -0.045em; line-height: .92; }
+.band:not(:has(> img)) h1::after { width: 48px; height: 3px; margin-top: clamp(28px, 4vw, 48px); }
+.band:not(:has(> img)) .sub { font-size: clamp(1.1rem, 1.5vw, 1.3rem); max-width: 26em; }
+.cover h1 { font-size: clamp(3rem, 9vw, 8.4rem); }
+.band h1 { font-size: clamp(2.8rem, 8vw, 7rem); }
+
+/* Case articles and about: more air */
+.case-big { gap: clamp(32px, 6vw, 96px); padding: clamp(64px, 9vw, 140px) 0; grid-template-columns: 1fr 1fr; }
+.case-big:nth-child(even) { grid-template-columns: 1fr 1fr; }
+.case-big > div:not(.art):not(.gallery) > p { font-size: 1.15rem; max-width: 22em; }
+.case-big .gallery { margin-top: clamp(24px, 3vw, 48px); }
+.profile { gap: clamp(40px, 8vw, 140px); }
+.profile p:first-of-type { font-size: clamp(1.2rem, 1.8vw, 1.5rem); }
+
+/* Mission and contact */
+.mission { background: var(--paper); border-top: 1px solid var(--line); }
+.cta-line { font-size: clamp(1.8rem, 5vw, 4.4rem); font-weight: 700; border-bottom: 1px solid var(--ink); }
+.site-footer { padding: 96px 0 40px; }
+
+@media (max-width: 899px) {
+  .work.w0, .work.w1, .work.w2, .work.w3 { grid-column: 1; margin-top: 0; }
+  .bleed a, .bleed figcaption { width: 100%; }
+  section { padding: clamp(72px, 16vw, 120px) 0; }
+}
+@media (max-width: 860px) { .case-big, .case-big:nth-child(even) { grid-template-columns: 1fr; } }
