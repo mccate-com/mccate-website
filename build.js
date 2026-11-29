@@ -114,7 +114,9 @@ ${alts}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${BASE}/images/og.jpg">
   <meta name="theme-color" content="#e0241b">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/style.css">${jsonld}
 ${autoLang}${site.analytics ? '  ' + site.analytics + '\n' : ''}</head>
 <body${light ? ' class="light"' : ''}>
@@ -447,6 +449,8 @@ copy(path.join(ROOT, 'images'), path.join(OUT, 'images'));
 copy(path.join(ROOT, 'admin'), path.join(OUT, 'admin'));
 copy(path.join(ROOT, 'robots.txt'), path.join(OUT, 'robots.txt'));
 copy(path.join(ROOT, 'favicon.svg'), path.join(OUT, 'favicon.svg'));
+copy(path.join(ROOT, 'favicon.ico'), path.join(OUT, 'favicon.ico'));
+copy(path.join(ROOT, 'apple-touch-icon.png'), path.join(OUT, 'apple-touch-icon.png'));
 copy(path.join(ROOT, '_redirects'), path.join(OUT, '_redirects'));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.map(u => `  <url>\n    <loc>${u.loc}</loc>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE + u.urlOf(l)}"/>`).join('\n')}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE + u.urlOf(DEFAULT)}"/>\n  </url>`).join('\n')}\n</urlset>\n`);
