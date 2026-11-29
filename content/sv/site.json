@@ -24,5 +24,9 @@
     "cases": "case",
     "about": "om-mig",
     "contact": "kontakt"
-  }
+  },
+  "kvk": "90958950",
+  "vat": "NL004853442B38",
+  "kvkLabel": "KvK",
+  "vatLabel": "Moms-ID"
 }

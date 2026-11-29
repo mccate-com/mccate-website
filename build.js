@@ -121,7 +121,7 @@ ${bodyHtml}
         <a href="${esc(site.linkedin)}" rel="noopener">LinkedIn</a>
       </nav>
       <p>${esc(site.brand)} &amp; Company<br>${esc(site.location)}<br><a href="mailto:${esc(site.email)}">${esc(site.email)}</a><br><a href="tel:${esc(site.phoneRaw)}">${esc(site.phone)}</a></p>
-      <p class="fine">&copy; ${new Date().getFullYear()} ${esc(site.brand)} &amp; Company</p>
+      <p class="fine">&copy; ${new Date().getFullYear()} ${esc(site.brand)} &amp; Company${site.kvk ? ` &middot; ${esc(site.kvkLabel)} ${esc(site.kvk)} &middot; ${esc(site.vatLabel)} ${esc(site.vat)}` : ''}</p>
     </div>
   </footer>
 </body>
@@ -326,6 +326,14 @@ for (const lang of LANGS) {
   }
 }
 
+{
+  const body = band('Page not found', 'Deze pagina bestaat niet (meer). This page does not exist. Try the menu, or go back to the home page.', null) +
+    `\n    <section style="padding-top:0"><div class="wrap"><a class="cta-line" href="/">mccate.com</a></div></section>`;
+  let html = layout(DEFAULT, 'home', body);
+  html = html.replace(/<link rel="(canonical|alternate)"[^>]*>\n?/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+    .replace(/<title>[^<]*<\/title>/, '<title>Page not found | McCate &amp; Company</title>').replace('</head>', '  <meta name="robots" content="noindex">\n</head>');
+  fs.writeFileSync(path.join(OUT, '404.html'), html);
+}
 const copy = (src, dst) => { if (fs.existsSync(src)) fs.cpSync(src, dst, { recursive: true }); };
 copy(path.join(ROOT, 'style.css'), path.join(OUT, 'style.css'));
 copy(path.join(ROOT, 'images'), path.join(OUT, 'images'));

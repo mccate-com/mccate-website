@@ -7,7 +7,11 @@
   "linkedin": "https://www.linkedin.com/in/friso-kater-0a3985193/",
   "location": "The Netherlands",
   "skip": "Skip to content",
-  "tagline": ["Innovate.", "Trust.", "Connect."],
+  "tagline": [
+    "Innovate.",
+    "Trust.",
+    "Connect."
+  ],
   "nav": {
     "home": "Home",
     "services": "Services",
@@ -20,5 +24,9 @@
     "cases": "cases",
     "about": "about",
     "contact": "contact"
-  }
+  },
+  "kvk": "90958950",
+  "vat": "NL004853442B38",
+  "kvkLabel": "Chamber of Commerce",
+  "vatLabel": "VAT"
 }
