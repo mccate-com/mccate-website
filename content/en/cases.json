@@ -11,7 +11,8 @@
     "challenge": "Challenge",
     "approach": "Approach",
     "result": "Result",
-    "more": "How we did it"
+    "more": "How we did it",
+    "next": "Next case"
   },
   "cases": [
     {

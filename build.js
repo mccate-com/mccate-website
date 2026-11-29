@@ -34,6 +34,8 @@ function urlFor(lang, key) {
   return (prefix + '/' + (slug ? slug + '/' : '')).replace(/\/{2,}/g, '/');
 }
 
+const caseUrl = (lang, id) => urlFor(lang, 'cases') + id + '/';
+
 const ART = {
   rings: {
     tile: `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="200" cy="200" r="140" stroke-dasharray="720 160"/><circle cx="200" cy="200" r="88" stroke-dasharray="400 153" stroke-opacity=".65"/><circle cx="200" cy="200" r="38" stroke-opacity=".4"/></g><circle cx="200" cy="200" r="12" fill="#fff"/><path d="M338 232 l-14 -22 l30 4z" fill="#fff"/></svg>`,
@@ -56,19 +58,20 @@ const artBg = a => ((a === 'rings' || a === 'flow') ? '#e0241b' : '#000');
 
 const PLAN = `<svg class="bg-plan" viewBox="0 0 420 460" aria-hidden="true"><rect class="parcel" x="10" y="10" width="120" height="100"/><rect class="parcel" x="140" y="10" width="130" height="70"/><rect class="parcel" x="280" y="10" width="130" height="150"/><rect class="parcel" x="10" y="120" width="90" height="130"/><rect class="parcel" x="110" y="90" width="160" height="160"/><rect class="target" x="280" y="170" width="130" height="110"/><rect class="parcel" x="10" y="260" width="150" height="110"/><rect class="parcel" x="170" y="260" width="100" height="190"/><rect class="parcel" x="280" y="290" width="130" height="160"/><path class="road" d="M60 330 C 60 230, 190 300, 190 200 S 250 150, 345 225"/></svg>`;
 
-function layout(lang, key, bodyHtml) {
+function layout(lang, key, bodyHtml, meta) {
   const d = data[lang];
   const site = d.site;
-  const seo = d[key].seo || {};
-  const self = BASE + urlFor(lang, key);
-  const alts = LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE + urlFor(l, key)}">`).join('\n') +
-    `\n  <link rel="alternate" hreflang="x-default" href="${BASE + urlFor(DEFAULT, key)}">`;
+  const seo = (meta && meta.seo) || d[key].seo || {};
+  const urlOf = (meta && meta.urlOf) || (l => urlFor(l, key));
+  const self = BASE + urlOf(lang);
+  const alts = LANGS.map(l => `  <link rel="alternate" hreflang="${l}" href="${BASE + urlOf(l)}">`).join('\n') +
+    `\n  <link rel="alternate" hreflang="x-default" href="${BASE + urlOf(DEFAULT)}">`;
   const nav = PAGES.map(k =>
     `<a href="${urlFor(lang, k)}"${k === key ? ' aria-current="page"' : ''}>${esc(site.nav[k])}</a>`).join('\n        ');
   const switcher = LANGS.length > 1
     ? `<span class="lang">${LANGS.map(l => l === lang
         ? `<span aria-current="true">${l.toUpperCase()}</span>`
-        : `<a href="${urlFor(l, key)}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`).join(' ')}</span>` : '';
+        : `<a href="${urlOf(l)}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`).join(' ')}</span>` : '';
   const jsonld = key === 'home' ? `
   <script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': BASE + '/#org', name: site.brand + ' & Company',
@@ -184,6 +187,51 @@ function caseVisual(c, variant) {
   return (ART[c.art] || {})[variant] || '';
 }
 
+const workTile = (lang, c, i) => `          <a class="work w${i % 4}" href="${caseUrl(lang, c.id)}">
+            <span class="work-img" style="background:${artBg(c.art)}">${caseVisual(c, 'tile')}</span>
+            <span class="work-cap">
+              <span class="no">No. ${String(i + 1).padStart(2, '0')}</span>
+              <h3>${esc(c.title)}</h3>
+              <p>${esc(c.summary)}</p>
+            </span>
+          </a>`;
+
+
+function caseDetail(lang, x, i, arr) {
+  const c = data[lang].cases, L = c.labels || {}, site = data[lang].site;
+  const has = k => (x[k] || '').trim();
+  const rows = ['client', 'challenge', 'approach', 'result'].filter(has)
+    .map(k => `              <dt>${esc(L[k] || k)}</dt><dd>${esc(x[k])}</dd>`).join('\n');
+  const next = arr[(i + 1) % arr.length];
+  const logos = (x.logos || []).filter(g => g && g.image);
+  const gallery = (x.gallery || []).filter(g => g && g.image);
+  return `${band(x.title, x.summary, null)}
+
+    <section class="case-detail" style="padding-top:0">
+      <div class="wrap">
+        <article class="case-big" id="${esc(x.id)}">
+          <div class="art" style="background:${artBg(x.art)}">${caseVisual(x, 'wide')}</div>
+          <div>
+${rows ? `            <dl>\n${rows}\n            </dl>` : ''}
+${logos.length ? `            <div class="logos">${logos.map(g => `<img src="${esc(g.image)}" alt="${esc(g.alt || '')}" loading="lazy">`).join('')}</div>\n` : ''}          </div>
+${gallery.length ? `          <div class="gallery${gallery.some(g => g.fit === 'contain') ? ' contain' : ''}">\n${gallery.map(g => `            <img src="${esc(g.image)}" alt="${esc(g.alt || x.title)}" loading="lazy">`).join('\n')}\n          </div>\n` : ''}        </article>
+        <nav class="case-nav" aria-label="Cases">
+          <a href="${urlFor(lang, 'cases')}">&larr; ${esc(data[lang].home.allCases)}</a>
+          ${arr.length > 1 ? `<a class="next" href="${caseUrl(lang, next.id)}"><span>${esc(L.next || 'Next')}</span> ${esc(next.title)} &rarr;</a>` : ''}
+        </nav>
+      </div>
+    </section>
+
+${emailLine(site, data[lang].home.cta)}`;
+}
+
+const caseMeta = (lang, x) => {
+  const own = x.seo || {};
+  let desc = own.description || (x.summary + ' ' + (x.result || '')).replace(/\s+/g, ' ').trim();
+  if (desc.length > 155) { desc = desc.slice(0, 155); desc = desc.slice(0, desc.lastIndexOf(' ')).replace(/[,;:.\-]$/, '') + '\u2026'; }
+  return { title: own.title || `${x.title} | McCate & Company`, description: desc };
+};
+
 const builders = {
   home(lang) {
     const { site, home: h, cases } = data[lang];
@@ -192,14 +240,7 @@ const builders = {
             <h3>${esc(s.title)}</h3>
             <p>${esc(s.text)}</p>
           </a>`).join('\n');
-    const tiles = (cases.cases || []).slice(0, 4).map((c, i) => `          <a class="work w${i % 4}" href="${urlFor(lang, 'cases')}#${esc(c.id)}">
-            <span class="work-img" style="background:${artBg(c.art)}">${caseVisual(c, 'tile')}</span>
-            <span class="work-cap">
-              <span class="no">No. ${String(i + 1).padStart(2, '0')}</span>
-              <h3>${esc(c.title)}</h3>
-              <p>${esc(c.summary)}</p>
-            </span>
-          </a>`).join('\n');
+    const tiles = (cases.cases || []).slice(0, 4).map((c, i) => workTile(lang, c, i)).join('\n');
     return `    <div class="cover">
 ${h.hero.image ? `      <img src="${esc(h.hero.image)}" alt="" fetchpriority="high">\n` : ''}      <div class="wrap">
         <h1>
@@ -219,7 +260,7 @@ ${(h.facts || []).length ? `        <dl class="facts">\n${h.facts.map(f => `    
     </section>
 
 ${h.feature && h.feature.image ? `    <figure class="bleed">
-      <a href="${urlFor(lang, 'cases')}#${esc(h.feature.link || '')}"><img src="${esc(h.feature.image)}" alt="${esc(h.feature.alt || '')}" loading="lazy"></a>
+      <a href="${h.feature.link ? caseUrl(lang, h.feature.link) : urlFor(lang, 'cases')}"><img src="${esc(h.feature.image)}" alt="${esc(h.feature.alt || '')}" loading="lazy"></a>
       <figcaption class="wrap">${esc(h.feature.caption || '')}</figcaption>
     </figure>
 
@@ -282,27 +323,14 @@ ${emailLine(site, s.cta, true)}`;
 
   cases(lang) {
     const { cases: c } = data[lang];
-    const L = c.labels || {};
-    const items = (c.cases || []).map((x, i, arr) => {
-      const row = k => `              <dt>${esc(L[k] || k)}</dt><dd>${esc(x[k])}</dd>`;
-      const has = k => (x[k] || '').trim();
-      const rows = ['client', 'result'].filter(has).map(row).join('\n');
-      const more = ['challenge', 'approach'].filter(has).map(row).join('\n');
-      return `        <article class="case-big" id="${esc(x.id)}"${i === arr.length - 1 ? ' style="border-bottom:2px solid var(--ink)"' : ''}>
-          <div class="art" style="background:${artBg(x.art)}">${caseVisual(x, 'wide')}</div>
-          <div>
-            <h2>${esc(x.title)}</h2>
-            <p>${esc(x.summary)}</p>
-${rows ? `            <dl>\n${rows}\n            </dl>` : ''}
-${more ? `            <details class="case-more"><summary>${esc(L.more || 'More')}</summary>\n            <dl>\n${more}\n            </dl></details>` : ''}
-${(x.logos || []).filter(g => g && g.image).length ? `            <div class="logos">${x.logos.filter(g => g && g.image).map(g => `<img src="${esc(g.image)}" alt="${esc(g.alt || '')}" loading="lazy">`).join('')}</div>\n` : ''}          </div>
-${(x.gallery || []).filter(g => g && g.image).length ? `          <div class="gallery${x.gallery.some(g => g && g.fit === 'contain') ? ' contain' : ''}">\n${x.gallery.filter(g => g && g.image).map(g => `            <img src="${esc(g.image)}" alt="${esc(g.alt || x.title)}" loading="lazy">`).join('\n')}\n          </div>\n` : ''}        </article>`;
-    }).join('\n');
+    const tiles = (c.cases || []).map((x, i) => workTile(lang, x, i)).join('\n');
     return `${band(c.title, c.sub, c.image)}
 
-    <section>
+    <section style="padding-top:0">
       <div class="wrap">
-${items}
+        <div class="works works-all">
+${tiles}
+        </div>
       </div>
     </section>`;
   },
@@ -368,23 +396,31 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 
 const sitemap = [];
+const emit = (url, html) => {
+  const dir = path.join(OUT, url);
+  fs.mkdirSync(dir, { recursive: true });
+  if (PREVIEW) {
+    const depth = url.split('/').filter(Boolean).length;
+    html = html.replace(/(href|src)="\/([^"]*)"/g, (m, a, p) => {
+      const [pth, hash] = p.split('#');
+      const file = (pth === '' || pth.endsWith('/')) ? pth + 'index.html' : pth;
+      return `${a}="${'../'.repeat(depth)}${file}${hash !== undefined ? '#' + hash : ''}"`;
+    });
+  }
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
+};
 for (const lang of LANGS) {
   for (const key of PAGES) {
     const url = urlFor(lang, key);
-    const dir = path.join(OUT, url);
-    fs.mkdirSync(dir, { recursive: true });
-    let html = layout(lang, key, builders[key](lang));
-    if (PREVIEW) {
-      const depth = url.split('/').filter(Boolean).length;
-      html = html.replace(/(href|src)="\/([^"]*)"/g, (m, a, p) => {
-        const [pth, hash] = p.split('#');
-        const file = (pth === '' || pth.endsWith('/')) ? pth + 'index.html' : pth;
-        return `${a}="${'../'.repeat(depth)}${file}${hash !== undefined ? '#' + hash : ''}"`;
-      });
-    }
-    fs.writeFileSync(path.join(dir, 'index.html'), html);
-    sitemap.push({ loc: BASE + url, key });
+    emit(url, layout(lang, key, builders[key](lang)));
+    sitemap.push({ loc: BASE + url, urlOf: l => urlFor(l, key) });
   }
+  const list = data[lang].cases.cases || [];
+  list.forEach((x, i, arr) => {
+    const url = caseUrl(lang, x.id);
+    emit(url, layout(lang, 'cases', caseDetail(lang, x, i, arr), { seo: caseMeta(lang, x), urlOf: l => caseUrl(l, x.id) }));
+    sitemap.push({ loc: BASE + url, urlOf: l => caseUrl(l, x.id) });
+  });
 }
 
 {
@@ -412,6 +448,6 @@ copy(path.join(ROOT, 'robots.txt'), path.join(OUT, 'robots.txt'));
 copy(path.join(ROOT, 'favicon.svg'), path.join(OUT, 'favicon.svg'));
 copy(path.join(ROOT, '_redirects'), path.join(OUT, '_redirects'));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.map(u => `  <url>\n    <loc>${u.loc}</loc>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE + urlFor(l, u.key)}"/>`).join('\n')}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE + urlFor(DEFAULT, u.key)}"/>\n  </url>`).join('\n')}\n</urlset>\n`);
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.map(u => `  <url>\n    <loc>${u.loc}</loc>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE + u.urlOf(l)}"/>`).join('\n')}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE + u.urlOf(DEFAULT)}"/>\n  </url>`).join('\n')}\n</urlset>\n`);
 
 console.log(`Built ${sitemap.length} pages in ${LANGS.join(', ')} -> dist/`);
