@@ -56,7 +56,9 @@
           "image": "/images/logo-prezero.png",
           "alt": "PreZero"
         }
-      ]
+      ],
+      "slug": "medical-innovation",
+      "category": "Medical innovation"
     },
     {
       "id": "canteen",
@@ -86,7 +88,9 @@
           "image": "/images/tua-evening.jpg",
           "alt": "The extension in the evening"
         }
-      ]
+      ],
+      "slug": "real-estate",
+      "category": "Real estate"
     },
     {
       "id": "qumey",
@@ -104,7 +108,9 @@
           "image": "/images/logo-qumey.png",
           "alt": "Qumey Metaal"
         }
-      ]
+      ],
+      "slug": "design",
+      "category": "Design"
     },
     {
       "id": "earth",
@@ -116,7 +122,9 @@
       "client": "Soil investigation and archaeology firm, Amersfoort (ongoing)",
       "challenge": "After seven years the manager left. The organisation had to keep running while nobody yet knew where its processes were fragile.",
       "approach": "Stepped in to keep operations going, then brought structure to the processes. First exposed the bottlenecks, now automating the repetitive work wherever possible.",
-      "result": "Continuity through the handover, clearer processes and less manual work, with the next improvements already in progress."
+      "result": "Continuity through the handover, clearer processes and less manual work, with the next improvements already in progress.",
+      "slug": "management",
+      "category": "Management"
     }
   ]
 }

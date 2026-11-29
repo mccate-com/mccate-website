@@ -56,7 +56,9 @@
           "image": "/images/logo-prezero.png",
           "alt": "PreZero"
         }
-      ]
+      ],
+      "slug": "medische-innovatie",
+      "category": "Medische innovatie"
     },
     {
       "id": "canteen",
@@ -86,7 +88,9 @@
           "image": "/images/tua-evening.jpg",
           "alt": "De uitbreiding in de avond"
         }
-      ]
+      ],
+      "slug": "vastgoed",
+      "category": "Vastgoed"
     },
     {
       "id": "qumey",
@@ -104,7 +108,9 @@
           "image": "/images/logo-qumey.png",
           "alt": "Qumey Metaal"
         }
-      ]
+      ],
+      "slug": "ontwerp",
+      "category": "Ontwerp"
     },
     {
       "id": "earth",
@@ -116,7 +122,9 @@
       "client": "Bodemonderzoek- en archeologiebedrijf, Amersfoort (lopend)",
       "challenge": "Na zeven jaar vertrok de manager. De organisatie moest blijven draaien, terwijl nog niemand wist waar de processen kwetsbaar waren.",
       "approach": "Ingestapt om de operatie draaiende te houden en daarna structuur gebracht in de processen. Eerst de knelpunten blootgelegd, nu automatiseren we het repeterende werk waar mogelijk.",
-      "result": "Continuïteit tijdens de overdracht, duidelijkere processen en minder handwerk, met de volgende verbeteringen al onderweg."
+      "result": "Continuïteit tijdens de overdracht, duidelijkere processen en minder handwerk, met de volgende verbeteringen al onderweg.",
+      "slug": "management",
+      "category": "Management"
     }
   ]
 }

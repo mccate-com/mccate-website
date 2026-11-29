@@ -56,7 +56,9 @@
           "image": "/images/logo-prezero.png",
           "alt": "PreZero"
         }
-      ]
+      ],
+      "slug": "medicinsk-innovation",
+      "category": "Medicinsk innovation"
     },
     {
       "id": "canteen",
@@ -86,7 +88,9 @@
           "image": "/images/tua-evening.jpg",
           "alt": "Utbyggnaden på kvällen"
         }
-      ]
+      ],
+      "slug": "fastigheter",
+      "category": "Fastigheter"
     },
     {
       "id": "qumey",
@@ -104,7 +108,9 @@
           "image": "/images/logo-qumey.png",
           "alt": "Qumey Metaal"
         }
-      ]
+      ],
+      "slug": "design",
+      "category": "Design"
     },
     {
       "id": "earth",
@@ -116,7 +122,9 @@
       "client": "Företag inom markundersökning och arkeologi, Amersfoort (pågående)",
       "challenge": "Efter sju år lämnade chefen. Organisationen måste fortsätta fungera medan ingen ännu visste var processerna var sköra.",
       "approach": "Klev in för att hålla verksamheten igång och skapade sedan struktur i processerna. Lade först fram flaskhalsarna och automatiserar nu det repetitiva arbetet där det går.",
-      "result": "Kontinuitet genom övergången, tydligare processer och mindre manuellt arbete, med nästa förbättringar redan på gång."
+      "result": "Kontinuitet genom övergången, tydligare processer och mindre manuellt arbete, med nästa förbättringar redan på gång.",
+      "slug": "ledning",
+      "category": "Ledning"
     }
   ]
 }

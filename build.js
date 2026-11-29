@@ -34,7 +34,8 @@ function urlFor(lang, key) {
   return (prefix + '/' + (slug ? slug + '/' : '')).replace(/\/{2,}/g, '/');
 }
 
-const caseUrl = (lang, id) => urlFor(lang, 'cases') + id + '/';
+const caseSlug = (lang, id) => { const x = ((data[lang].cases || {}).cases || []).find(c => c.id === id); return (x && x.slug) || id; };
+const caseUrl = (lang, id) => urlFor(lang, 'cases') + caseSlug(lang, id) + '/';
 
 const ART = {
   rings: {
@@ -190,7 +191,7 @@ function caseVisual(c, variant) {
 const workTile = (lang, c, i) => `          <a class="work w${i % 4}" href="${caseUrl(lang, c.id)}">
             <span class="work-img" style="background:${artBg(c.art)}">${caseVisual(c, 'tile')}</span>
             <span class="work-cap">
-              <span class="no">No. ${String(i + 1).padStart(2, '0')}</span>
+              <span class="no">${c.category ? esc(c.category) : 'No. ' + String(i + 1).padStart(2, '0')}</span>
               <h3>${esc(c.title)}</h3>
               <p>${esc(c.summary)}</p>
             </span>

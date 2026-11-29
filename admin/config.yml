@@ -138,6 +138,8 @@ collections:
                 fields:
                   - { label: Logo, name: image, widget: image }
                   - { label: Name, name: alt, widget: string, required: false }
+              - { label: "Field label shown on the tile (e.g. Real estate)", name: category, widget: string, required: false }
+              - { label: "Web address of this case (lowercase, hyphens), e.g. real-estate", name: slug, widget: string, required: false }
               - { label: "Graphic when there is no photo", name: art, widget: select, options: [rings, bars, plan, flow], default: rings }
               - { label: Client and partners, name: client, widget: string, required: false }
               - { label: Challenge, name: challenge, widget: text, required: false }
@@ -355,6 +357,8 @@ collections:
                 fields:
                   - { label: Logo, name: image, widget: image }
                   - { label: Name, name: alt, widget: string, required: false }
+              - { label: "Field label shown on the tile (e.g. Real estate)", name: category, widget: string, required: false }
+              - { label: "Web address of this case (lowercase, hyphens), e.g. real-estate", name: slug, widget: string, required: false }
               - { label: "Graphic when there is no photo", name: art, widget: select, options: [rings, bars, plan, flow], default: rings }
               - { label: Client and partners, name: client, widget: string, required: false }
               - { label: Challenge, name: challenge, widget: text, required: false }
@@ -572,6 +576,8 @@ collections:
                 fields:
                   - { label: Logo, name: image, widget: image }
                   - { label: Name, name: alt, widget: string, required: false }
+              - { label: "Field label shown on the tile (e.g. Real estate)", name: category, widget: string, required: false }
+              - { label: "Web address of this case (lowercase, hyphens), e.g. real-estate", name: slug, widget: string, required: false }
               - { label: "Graphic when there is no photo", name: art, widget: select, options: [rings, bars, plan, flow], default: rings }
               - { label: Client and partners, name: client, widget: string, required: false }
               - { label: Challenge, name: challenge, widget: text, required: false }
