@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Quickscan, beslissingssparring, verbetersprint | McCate",
-    "description": "Drie korte manieren om complexe projecten in beweging te krijgen: quickscan, beslissingssparring en verbetersprint, voor ruimtelijke ontwikkeling en innovatie."
+    "title": "Quickscan, beslissingssparring, conceptsprint | McCate",
+    "description": "Drie korte manieren om vastgelopen projecten in beweging te krijgen: quickscan, beslissingssparring en conceptsprint, als strategisch en creatief advies."
   },
   "title": "Diensten",
   "sub": "Drie korte manieren om in beweging te komen. Elk begint bij de mensen die moeten beslissen.",
@@ -29,13 +29,13 @@
     },
     {
       "id": "sprint",
-      "title": "Verbetersprint",
-      "text": "Als een verbetering niet alleen advies maar ook handen nodig heeft, leiden we een korte sprint met een helder doel en dragen daarna over. Interim management in korte, gerichte vorm. Past als het plan er ligt en de handen ontbreken.",
+      "title": "Conceptsprint",
+      "text": "Als de richting nog open ligt, doen we een korte sprint: opties verkennen, concepten uitwerken, die toetsen bij de betrokkenen en eindigen met een gekozen richting en een plan. Je krijgt advies en een concept, geen maanden operationeel werk. Past als de richting nog open ligt en mensen iets nodig hebben om op te reageren.",
       "bullets": [
-        "Vast doel en vaste duur, meestal vier tot twaalf weken",
-        "De operatie draaiende houden, knelpunten vinden, automatiseren wat zich herhaalt",
-        "Actief in je team, daarna een schone overdracht",
-        "Langere interimopdrachten op aanvraag"
+        "Vast doel en vaste duur, meestal vier tot acht weken",
+        "Opties en concepten, getoetst bij de betrokkenen",
+        "Een gekozen richting en een plan waar anderen mee verder kunnen",
+        "Presentatie aan beslissers, gemeente of omwonenden"
       ]
     }
   ],

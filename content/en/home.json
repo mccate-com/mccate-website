@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Short assignments for stuck projects | McCate & Company",
-    "description": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation, from a technical, design and business background. Netherlands and Sweden."
+    "description": "Strategic and creative advice for spatial and business challenges: quick scans, decision sparring and concept sprints. Netherlands and Sweden."
   },
   "hero": {
     "lines": [
@@ -9,7 +9,7 @@
       "projects",
       "moving again."
     ],
-    "intro": "Short assignments in spatial development and innovation, in the Netherlands and Sweden. We look at what is technically possible and what works for the business.",
+    "intro": "Strategic and creative advice for spatial and business challenges, in the Netherlands and Sweden. We switch between design, technology, business and the people around the table.",
     "button": "Start a conversation",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -28,18 +28,18 @@
     },
     {
       "anchor": "sprint",
-      "title": "Improvement sprint",
-      "text": "Four to twelve weeks in your team on one clear goal, then a clean handover."
+      "title": "Concept sprint",
+      "text": "Four to eight weeks. From options to a chosen direction and a plan people support."
     }
   ],
   "workHeading": "Selected work",
   "allCases": "All cases",
-  "mission": "We know both sides: design and technology, and business. So we can talk to the designer and to the director, and translate between them.",
+  "mission": "We know both sides: design and technology, and business. So we can switch between the designer, the director and the municipality, and keep everyone on board.",
   "cta": "Tell us where your project is stuck. We reply within a couple of working days.",
   "facts": [
     {
       "label": "Focus",
-      "value": "Spatial development and innovation"
+      "value": "Spatial and business challenges"
     },
     {
       "label": "Where",
@@ -47,7 +47,7 @@
     },
     {
       "label": "Approach",
-      "value": "Short, concrete, design and business"
+      "value": "Short, creative, strategic"
     }
   ],
   "feature": {

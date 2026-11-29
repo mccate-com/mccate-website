@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Snabbanalys, beslutssparring, förbättringssprint | McCate",
-    "description": "Tre korta sätt att få komplexa projekt i rörelse: snabbanalys, beslutssparring och förbättringssprint, för samhällsbyggnad och innovation."
+    "title": "Snabbanalys, beslutssparring, konceptsprint | McCate",
+    "description": "Tre korta sätt att få fastkörda projekt att röra sig: snabbanalys, beslutssparring och konceptsprint, som strategiska och kreativa råd."
   },
   "title": "Tjänster",
   "sub": "Tre korta sätt att komma i gång. Varje börjar hos de människor som ska fatta beslutet.",
@@ -29,13 +29,13 @@
     },
     {
       "id": "sprint",
-      "title": "Förbättringssprint",
-      "text": "När en förbättring behöver händer och inte bara råd leder vi en kort sprint med ett tydligt mål och lämnar sedan över. Interimsledning i kort, fokuserad form. Passar när planen finns men händerna saknas.",
+      "title": "Konceptsprint",
+      "text": "När riktningen fortfarande är öppen kör vi en kort sprint: utforska alternativ, utveckla koncept, testa dem med de berörda och avsluta med en vald riktning och en plan. Ni får råd och ett koncept, inte månader av operativt arbete. Passar när riktningen är öppen och människor behöver något att reagera på.",
       "bullets": [
-        "Fast mål och tidsram, oftast fyra till tolv veckor",
-        "Hålla verksamheten igång, hitta flaskhalsar, automatisera det som upprepas",
-        "Aktiv i ditt team, sedan en ren överlämning",
-        "Längre interimsuppdrag på begäran"
+        "Fast mål och fast tid, oftast fyra till åtta veckor",
+        "Alternativ och koncept, testade med de berörda",
+        "En vald riktning och en plan som andra kan gå vidare med",
+        "Presentation för beslutsfattare, kommun eller grannar"
       ]
     }
   ],

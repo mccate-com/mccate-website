@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Korte opdrachten voor vastgelopen projecten | McCate & Company",
-    "description": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie, vanuit een achtergrond in techniek, ontwerp en business. Nederland en Zweden."
+    "description": "Strategisch en creatief advies voor ruimtelijke en zakelijke vraagstukken: quickscans, beslissingssparring en conceptsprints. Nederland en Zweden."
   },
   "hero": {
     "lines": [
@@ -10,7 +10,7 @@
       "projecten weer",
       "in beweging."
     ],
-    "intro": "Korte opdrachten in ruimtelijke ontwikkeling en innovatie, in Nederland en Zweden. We kijken naar wat technisch kan en wat zakelijk werkt.",
+    "intro": "Strategisch en creatief advies voor ruimtelijke en zakelijke vraagstukken, in Nederland en Zweden. We schakelen tussen ontwerp, techniek, business en de mensen aan tafel.",
     "button": "Start een gesprek",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -29,18 +29,18 @@
     },
     {
       "anchor": "sprint",
-      "title": "Verbetersprint",
-      "text": "Vier tot twaalf weken in je team aan één duidelijk doel, daarna een nette overdracht."
+      "title": "Conceptsprint",
+      "text": "Vier tot acht weken. Van opties naar een gekozen richting en een plan waar mensen achter staan."
     }
   ],
   "workHeading": "Geselecteerd werk",
   "allCases": "Alle cases",
-  "mission": "We kennen beide kanten: ontwerp en techniek, en business. Daardoor praten we met de ontwerper én met de directeur en vertalen we tussen die twee.",
+  "mission": "We kennen beide kanten: ontwerp en techniek, en business. Daardoor schakelen we tussen de ontwerper, de directeur en de gemeente, en houden we iedereen aan boord.",
   "cta": "Vertel ons waar je project vastloopt. We reageren binnen een paar werkdagen.",
   "facts": [
     {
       "label": "Focus",
-      "value": "Ruimtelijke ontwikkeling en innovatie"
+      "value": "Ruimtelijke en zakelijke vraagstukken"
     },
     {
       "label": "Waar",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Aanpak",
-      "value": "Kort, concreet, ontwerp én business"
+      "value": "Kort, creatief, strategisch"
     }
   ],
   "feature": {

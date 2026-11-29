@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Quick Scan, Decision Sparring, Improvement Sprint | McCate",
-    "description": "Three short ways to get complex projects moving: quick scan, decision sparring and improvement sprint, for spatial development and innovation."
+    "title": "Quick Scan, Decision Sparring, Concept Sprint | McCate",
+    "description": "Three short ways to get stuck projects moving: quick scan, decision sparring and concept sprint, as strategic and creative advice."
   },
   "title": "Services",
   "sub": "Three short ways to get moving. Each one starts with the people who have to decide.",
@@ -29,13 +29,13 @@
     },
     {
       "id": "sprint",
-      "title": "Improvement sprint",
-      "text": "When an improvement needs hands as well as advice, we lead a short sprint with a clear goal and then hand over. This is interim management in its short, focused form. Fits when the plan is there and the hands are missing.",
+      "title": "Concept sprint",
+      "text": "When the way forward is still open, we run a short sprint: explore options, develop concepts, test them with the people involved and end with a chosen direction and a plan. You get advice and a concept, not months of operations. Fits when the direction is still open and people need something to react to.",
       "bullets": [
-        "Fixed goal and duration, usually four to twelve weeks",
-        "Keep operations running, find the bottlenecks, automate what repeats",
-        "Active in your team, then a clean handover",
-        "Longer interim assignments on request"
+        "Fixed goal and duration, usually four to eight weeks",
+        "Options and concepts, tested with the people involved",
+        "A chosen direction and a plan others can act on",
+        "Presentation to decision-makers, the municipality or neighbours"
       ]
     }
   ],
