@@ -548,3 +548,6 @@ p:last-child { margin-bottom: 0; }
 .work-img, .work.w0 .work-img, .work.w1 .work-img, .work.w2 .work-img, .work.w3 .work-img { aspect-ratio: 16 / 9 !important; }
 .work.w1, .work.w3 { margin-top: var(--s4); }
 .works { gap: var(--s5) clamp(16px, 2vw, 32px); }
+.facts { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 899px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .facts { grid-template-columns: 1fr; } }
