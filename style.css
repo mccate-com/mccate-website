@@ -459,3 +459,40 @@ section:nth-of-type(1) .statement::before { width: 48px; height: 3px; margin-bot
   .bleed a, .bleed figcaption { width: auto; margin-left: 16.66%; max-width: none; padding-left: 0; padding-right: 0; }
 }
 @media (min-width: 900px) { .case-big h2 { font-size: clamp(2rem, 3.4vw, 3.4rem); overflow-wrap: anywhere; } }
+
+/* ===== Alignment fix: one left axis shared with header, hero and footer; narrower side margins ===== */
+:root { --max: 1480px; --gutter: clamp(20px, 5vw, 80px); }
+@media (min-width: 900px) {
+  .statement, .facts, .index, .works, .more, .cta-line, .cta-sub, .contact-list, .svc, .case-big, .profile, .kicker,
+  section:nth-of-type(1) .statement, .mission .statement { margin-left: 0 !important; }
+  .statement { max-width: 20em; }
+  /* Axis A = column 1, axis B = column 7, for every two-part row */
+  .index-row > :first-child, .svc > :first-child { grid-column: 1 / span 5; }
+  .index-row > :last-child, .svc > :last-child { grid-column: 7 / span 5; }
+  .case-big > .art, .case-big:nth-child(even) > .art { grid-column: 1 / span 5; }
+  .case-big > div:not(.art):not(.gallery), .case-big:nth-child(even) > div:not(.art):not(.gallery) { grid-column: 7 / span 5; }
+  .case-big > .gallery { grid-column: 1 / span 5; }
+  .work.w0, .work.w2 { grid-column: 1 / span 5; }
+  .work.w1, .work.w3 { grid-column: 7 / span 5; }
+  .bleed { max-width: var(--max); padding: 0 var(--gutter); margin: 0 auto clamp(96px, 14vw, 200px); }
+  .bleed a, .bleed figcaption { margin-left: 0; }
+  .facts { grid-template-columns: repeat(3, 1fr); }
+}
+.case-big > .art { aspect-ratio: 4 / 3; }
+section { padding: clamp(80px, 11vw, 170px) 0; }
+
+/* Symmetry: left block cols 1-5, right block cols 8-12 (ends on the same right edge as the hairlines) */
+@media (min-width: 900px) {
+  .index-row > :last-child, .svc > :last-child { grid-column: 8 / span 5; }
+  .case-big > div:not(.art):not(.gallery), .case-big:nth-child(even) > div:not(.art):not(.gallery) { grid-column: 8 / span 5; }
+  .work.w1, .work.w3 { grid-column: 8 / span 5; }
+}
+
+/* Footer on the same axes: brand at A, links at B, contact at the right edge of B */
+@media (min-width: 900px) {
+  .site-footer .wrap { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: clamp(16px, 2vw, 32px); }
+  .site-footer .tagline { grid-column: 1 / span 5; }
+  .site-footer .foot-nav { grid-column: 8 / span 2; }
+  .site-footer .wrap > p:not(.tagline):not(.fine) { grid-column: 10 / span 3; }
+  .site-footer .fine { grid-column: 1 / -1; }
+}
