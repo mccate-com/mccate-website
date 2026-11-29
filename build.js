@@ -71,9 +71,13 @@ function layout(lang, key, bodyHtml) {
         : `<a href="${urlFor(l, key)}" hreflang="${l}" lang="${l}">${l.toUpperCase()}</a>`).join(' ')}</span>` : '';
   const jsonld = key === 'home' ? `
   <script type="application/ld+json">${JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'ProfessionalService', name: site.brand + ' & Company',
-    url: BASE + '/', description: seo.description, founder: { '@type': 'Person', name: site.founder },
-    areaServed: ['NL', 'SE'], telephone: site.phoneRaw, email: site.email
+    '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': BASE + '/#org', name: site.brand + ' & Company',
+    url: BASE + '/', logo: BASE + '/images/og.jpg', image: BASE + '/images/og.jpg', description: seo.description,
+    founder: { '@type': 'Person', name: site.founder, jobTitle: (data[lang].about || {}).role || 'Founder', sameAs: [site.linkedin] },
+    areaServed: [{ '@type': 'Country', name: 'Netherlands' }, { '@type': 'Country', name: 'Sweden' }],
+    address: { '@type': 'PostalAddress', addressCountry: 'NL' }, telephone: site.phoneRaw, email: site.email,
+    vatID: site.vat, identifier: site.kvk ? { '@type': 'PropertyValue', name: 'KvK', value: site.kvk } : undefined,
+    sameAs: [site.linkedin], availableLanguage: LANGS, knowsAbout: ['strategy', 'creative problem solving', 'spatial development', 'innovation', 'design']
   })}</script>` : '';
   const firstBand = (bodyHtml.match(/<div class="band">[\s\S]*?<div class="wrap">/) || [''])[0];
   const autoLang = (key === 'home' && lang === DEFAULT) ? `  <script>
@@ -98,6 +102,7 @@ function layout(lang, key, bodyHtml) {
 ${alts}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="${esc(site.brand)} &amp; Company">
+  <meta property="og:locale" content="${({ en: 'en_GB', nl: 'nl_NL', sv: 'sv_SE' })[lang] || lang}">
   <meta property="og:title" content="${esc(seo.title)}">
   <meta property="og:description" content="${esc(seo.description)}">
   <meta property="og:url" content="${self}">
@@ -107,7 +112,7 @@ ${alts}
   <meta name="theme-color" content="#e0241b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">${jsonld}
-${autoLang}</head>
+${autoLang}${site.analytics ? '  ' + site.analytics + '\n' : ''}</head>
 <body${light ? ' class="light"' : ''}>
   <a class="skip" href="#main">${esc(site.skip)}</a>
   <header class="hdr">
@@ -378,7 +383,7 @@ for (const lang of LANGS) {
       });
     }
     fs.writeFileSync(path.join(dir, 'index.html'), html);
-    sitemap.push(BASE + url);
+    sitemap.push({ loc: BASE + url, key });
   }
 }
 
@@ -407,6 +412,6 @@ copy(path.join(ROOT, 'robots.txt'), path.join(OUT, 'robots.txt'));
 copy(path.join(ROOT, 'favicon.svg'), path.join(OUT, 'favicon.svg'));
 copy(path.join(ROOT, '_redirects'), path.join(OUT, '_redirects'));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.map(u => `  <url>\n    <loc>${u.loc}</loc>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE + urlFor(l, u.key)}"/>`).join('\n')}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE + urlFor(DEFAULT, u.key)}"/>\n  </url>`).join('\n')}\n</urlset>\n`);
 
 console.log(`Built ${sitemap.length} pages in ${LANGS.join(', ')} -> dist/`);

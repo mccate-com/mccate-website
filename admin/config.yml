@@ -204,6 +204,7 @@ collections:
           - { label: Phone (display), name: phone, widget: string }
           - { label: "Phone (for links, no spaces, e.g. +31611834523)", name: phoneRaw, widget: string }
           - { label: LinkedIn URL, name: linkedin, widget: string }
+          - { label: "Analytics snippet (paste the script tag from Plausible, Umami or similar; empty = no analytics)", name: analytics, widget: text, required: false }
           - { label: Location, name: location, widget: string }
           - { label: "Skip link text", name: skip, widget: string }
           - label: Footer tagline, one word per row
@@ -419,6 +420,7 @@ collections:
           - { label: Phone (display), name: phone, widget: string }
           - { label: "Phone (for links, no spaces, e.g. +31611834523)", name: phoneRaw, widget: string }
           - { label: LinkedIn URL, name: linkedin, widget: string }
+          - { label: "Analytics snippet (paste the script tag from Plausible, Umami or similar; empty = no analytics)", name: analytics, widget: text, required: false }
           - { label: Location, name: location, widget: string }
           - { label: "Skip link text", name: skip, widget: string }
           - label: Footer tagline, one word per row
@@ -634,6 +636,7 @@ collections:
           - { label: Phone (display), name: phone, widget: string }
           - { label: "Phone (for links, no spaces, e.g. +31611834523)", name: phoneRaw, widget: string }
           - { label: LinkedIn URL, name: linkedin, widget: string }
+          - { label: "Analytics snippet (paste the script tag from Plausible, Umami or similar; empty = no analytics)", name: analytics, widget: text, required: false }
           - { label: Location, name: location, widget: string }
           - { label: "Skip link text", name: skip, widget: string }
           - label: Footer tagline, one word per row
