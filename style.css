@@ -538,3 +538,8 @@ p:last-child { margin-bottom: 0; }
 .site-footer p, .site-footer .fine, .kicker, .cta-sub { max-width: none; }
 .site-footer p { margin-bottom: 0; }
 .cta-sub { max-width: 30em; }
+.case-big dl { grid-template-columns: 9em 1fr; column-gap: var(--s2); }
+.case-big { padding-bottom: var(--s4); }
+.case-big .logos { margin-top: var(--s3); }
+.case-big:last-child { padding-bottom: var(--s5); }
+@media (max-width: 899px) { .case-big dl { grid-template-columns: 1fr; } .case-big dt { padding-bottom: 0; border-bottom: 0; } }
