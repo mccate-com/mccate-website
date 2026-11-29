@@ -51,7 +51,7 @@
     },
     {
       "label": "Sectors",
-      "value": "Any sector, for example real estate, healthcare, medical industry, materials, education."
+      "value": "Industry-agnostic, for example real estate, healthcare, medical industry, materials, education."
     }
   ],
   "feature": {
