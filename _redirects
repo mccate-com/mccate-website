@@ -6,15 +6,18 @@
 /04-contact                   /contact/   301
 
 # first version of the case URLs
-/cases/recover/   /cases/medical-innovation/   301
+/cases/recover/   /cases/product-innovation/   301
 /cases/canteen/   /cases/real-estate/   301
 /cases/qumey/   /cases/design/   301
 /cases/earth/   /cases/management/   301
-/nl/cases/recover/   /nl/cases/medische-innovatie/   301
+/nl/cases/recover/   /nl/cases/productinnovatie/   301
 /nl/cases/canteen/   /nl/cases/vastgoed/   301
 /nl/cases/qumey/   /nl/cases/ontwerp/   301
 /nl/cases/earth/   /nl/cases/management/   301
-/sv/case/recover/   /sv/case/medicinsk-innovation/   301
+/sv/case/recover/   /sv/case/produktinnovation/   301
 /sv/case/canteen/   /sv/case/fastigheter/   301
 /sv/case/qumey/   /sv/case/design/   301
 /sv/case/earth/   /sv/case/ledning/   301
+/cases/medical-innovation/   /cases/product-innovation/   301
+/nl/cases/medische-innovatie/   /nl/cases/productinnovatie/   301
+/sv/case/medicinsk-innovation/   /sv/case/produktinnovation/   301
