@@ -1,16 +1,16 @@
 {
   "seo": {
-    "title": "Kort, skarp hjälp för komplexa projekt | McCate & Company",
-    "description": "Snabbanalyser, beslutssparring och korta förbättringssprintar för samhällsbyggnad och innovation. Människan i centrum. Nederländerna och Sverige."
+    "title": "Korta uppdrag för fastkörda projekt | McCate & Company",
+    "description": "Snabbanalys, beslutssparring och korta förbättringssprintar för samhällsbyggnad och innovation, med bakgrund i teknik, design och affärer. Nederländerna och Sverige."
   },
   "hero": {
     "lines": [
-      "Kort, skarp",
-      "hjälp för att få",
+      "Vi får",
+      "fastkörda",
       "projekt att",
-      "komma i rörelse."
+      "röra sig igen."
     ],
-    "intro": "Snabbanalyser, beslutssparring och korta förbättringssprintar för samhällsbyggnad och innovation. Beslut fattas av människor, så det är där vi börjar.",
+    "intro": "Korta uppdrag inom samhällsbyggnad och innovation, i Nederländerna och Sverige. Vi ser både på vad som är tekniskt möjligt och vad som fungerar för verksamheten.",
     "button": "Starta ett samtal",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -20,23 +20,23 @@
     {
       "anchor": "quick-scan",
       "title": "Snabbanalys",
-      "text": "En till två veckor. Var fastnar det, vad löser upp mest och vad gör vi först?"
+      "text": "Två veckor. Var fastnar det, och vad gör vi först?"
     },
     {
       "anchor": "sparring",
       "title": "Beslutssparring",
-      "text": "En diskussionspartner för chefer och team som står inför ett svårt val, med blick för både processen och människorna."
+      "text": "En utomstående blick innan ni tar ett svårt beslut."
     },
     {
       "anchor": "sprint",
       "title": "Förbättringssprint",
-      "text": "Några veckor, ett tydligt mål, sedan överlämning. Handfast ledarskap utan månader av drift."
+      "text": "Fyra till tolv veckor i ert team med ett tydligt mål, därefter en ren överlämning."
     }
   ],
   "workHeading": "Utvalt arbete",
   "allCases": "Alla case",
-  "mission": "Projekt kommer i rörelse när människor litar på varandra. Det förtroendet bygger vi med tydligt språk och verklig kontakt.",
-  "cta": "Berätta var ditt projekt har fastnat. Vi svarar på klarspråk.",
+  "mission": "Vi känner båda sidorna: design och teknik, och affärer. Därför kan vi prata med både designern och direktören och översätta mellan dem.",
+  "cta": "Berätta var ert projekt har fastnat. Vi svarar inom ett par arbetsdagar.",
   "facts": [
     {
       "label": "Fokus",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Arbetssätt",
-      "value": "Kort, fokuserat, människan först"
+      "value": "Kort, konkret, design och affärer"
     }
   ],
   "feature": {

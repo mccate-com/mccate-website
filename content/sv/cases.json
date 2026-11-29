@@ -15,8 +15,8 @@
   "cases": [
     {
       "id": "recover",
-      "title": "ReCover",
-      "summary": "Cirkulär design och affärsmodell för medicinska munskydd.",
+      "title": "En cirkulär ansiktsmask för sjukhus",
+      "summary": "Cirkulär design och affärsmodell, från koncept till pilotplan.",
       "art": "rings",
       "image": "",
       "imageAlt": "",
@@ -58,8 +58,8 @@
     },
     {
       "id": "canteen",
-      "title": "Universitetskantin",
-      "summary": "En glasutbyggnad av en universitetskantin, byggd kring ett träd som fick stå kvar.",
+      "title": "En matsalsutbyggnad kring ett skyddat träd",
+      "summary": "Tre koncept för en trång tomt, presenterade för kommunen och grannarna.",
       "art": "plan",
       "image": "/images/tua-exterior.jpg",
       "imageAlt": "Visualisering av glasutbyggnaden vid Theologische Universiteit Apeldoorn, med träribbor och en tegelskorsten",
@@ -88,8 +88,8 @@
     },
     {
       "id": "qumey",
-      "title": "Qumey",
-      "summary": "Konceptdesign för ett nytt cirkulärt produktsortiment.",
+      "title": "Ett cirkulärt produktsortiment synliggjort",
+      "summary": "Designkriterier, ett första digitalt koncept och en bild som berättar historien.",
       "art": "bars",
       "image": "/images/9c3ad9e4557b4f0d99b94f5e44e3a3c6.jpg",
       "imageAlt": "3D-illustration av Qumeys cirkulära produktsortiment",
@@ -106,8 +106,8 @@
     },
     {
       "id": "earth",
-      "title": "Interimsledning",
-      "summary": "Att hålla ett företag inom markundersökning och arkeologi igång, och sedan få det att fungera bättre.",
+      "title": "Interim hos ett markundersöknings- och arkeologiföretag",
+      "summary": "Chefen lämnade. Arbetet måste fortsätta.",
       "art": "flow",
       "image": "/images/interim-management.svg",
       "imageAlt": "Illustration: trassliga linjer passerar en port och kommer ut som prydliga parallella linjer",

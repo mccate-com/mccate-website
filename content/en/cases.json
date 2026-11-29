@@ -15,8 +15,8 @@
   "cases": [
     {
       "id": "recover",
-      "title": "ReCover",
-      "summary": "Circular design and business model for medical face masks.",
+      "title": "A circular face mask for hospitals",
+      "summary": "Circular design and business model, from concept to pilot roadmap.",
       "art": "rings",
       "image": "",
       "imageAlt": "",
@@ -58,8 +58,8 @@
     },
     {
       "id": "canteen",
-      "title": "University canteen",
-      "summary": "A glazed extension for a university canteen, built around a tree that had to stay.",
+      "title": "A canteen extension around a protected tree",
+      "summary": "Three concepts for a tight site, presented to the municipality and the neighbours.",
       "art": "plan",
       "image": "/images/tua-exterior.jpg",
       "imageAlt": "Render of the glazed extension at Theologische Universiteit Apeldoorn, with timber fins and a brick chimney",
@@ -88,8 +88,8 @@
     },
     {
       "id": "qumey",
-      "title": "Qumey",
-      "summary": "Conceptual design for a new circular product range.",
+      "title": "A circular product range made visible",
+      "summary": "Design criteria, a first digital concept and one image that tells the story.",
       "art": "bars",
       "image": "/images/9c3ad9e4557b4f0d99b94f5e44e3a3c6.jpg",
       "imageAlt": "3D artist impression of Qumey's circular product range",
@@ -106,8 +106,8 @@
     },
     {
       "id": "earth",
-      "title": "Interim management",
-      "summary": "Keeping a soil investigation and archaeology firm running, then making it run better.",
+      "title": "Interim at a soil investigation and archaeology firm",
+      "summary": "The manager left. The work had to keep going.",
       "art": "flow",
       "image": "/images/interim-management.svg",
       "imageAlt": "Illustration: tangled lines pass through a gate and come out as clean parallel lines",

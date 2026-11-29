@@ -1,16 +1,16 @@
 {
   "seo": {
-    "title": "Korte, scherpe hulp voor complexe projecten | McCate & Company",
-    "description": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie. De mens centraal. Nederland en Zweden."
+    "title": "Korte opdrachten voor vastgelopen projecten | McCate & Company",
+    "description": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie, vanuit een achtergrond in techniek, ontwerp en business. Nederland en Zweden."
   },
   "hero": {
     "lines": [
-      "Korte, scherpe",
-      "hulp om projecten",
-      "in beweging",
-      "te krijgen."
+      "We krijgen",
+      "vastgelopen",
+      "projecten weer",
+      "in beweging."
     ],
-    "intro": "Quickscans, beslissingssparring en korte verbetersprints voor ruimtelijke ontwikkeling en innovatie. Beslissingen worden door mensen genomen, dus daar beginnen we.",
+    "intro": "Korte opdrachten in ruimtelijke ontwikkeling en innovatie, in Nederland en Zweden. We kijken naar wat technisch kan en wat zakelijk werkt.",
     "button": "Start een gesprek",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -20,23 +20,23 @@
     {
       "anchor": "quick-scan",
       "title": "Quickscan",
-      "text": "Een tot twee weken. Waar loopt het vast, wat lost het meeste op en wat doen we eerst?"
+      "text": "Twee weken. Waar loopt het vast en wat doen we eerst?"
     },
     {
       "anchor": "sparring",
       "title": "Beslissingssparring",
-      "text": "Een sparringpartner voor directeuren en teams die voor een lastige keuze staan, met oog voor zowel het proces als de mensen."
+      "text": "Een blik van buiten voordat je een lastige keuze maakt."
     },
     {
       "anchor": "sprint",
       "title": "Verbetersprint",
-      "text": "Een paar weken, een helder doel, dan overdracht. Hands-on leiding zonder maandenlang operationeel werk."
+      "text": "Vier tot twaalf weken in je team aan één duidelijk doel, daarna een nette overdracht."
     }
   ],
   "workHeading": "Geselecteerd werk",
   "allCases": "Alle cases",
-  "mission": "Projecten komen in beweging als mensen elkaar vertrouwen. Dat vertrouwen bouwen we op met heldere taal en echte verbinding.",
-  "cta": "Vertel ons waar je project vastloopt. We antwoorden in heldere taal.",
+  "mission": "We kennen beide kanten: ontwerp en techniek, en business. Daardoor praten we met de ontwerper én met de directeur en vertalen we tussen die twee.",
+  "cta": "Vertel ons waar je project vastloopt. We reageren binnen een paar werkdagen.",
   "facts": [
     {
       "label": "Focus",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Aanpak",
-      "value": "Kort, gericht, mens voorop"
+      "value": "Kort, concreet, ontwerp én business"
     }
   ],
   "feature": {

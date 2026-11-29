@@ -15,8 +15,8 @@
   "cases": [
     {
       "id": "recover",
-      "title": "ReCover",
-      "summary": "Circulair ontwerp en businessmodel voor medische mondmaskers.",
+      "title": "Een circulair mondmasker voor ziekenhuizen",
+      "summary": "Circulair ontwerp en businessmodel, van concept tot pilotroutekaart.",
       "art": "rings",
       "image": "",
       "imageAlt": "",
@@ -58,8 +58,8 @@
     },
     {
       "id": "canteen",
-      "title": "Universiteitskantine",
-      "summary": "Een glazen uitbreiding voor een universiteitskantine, gebouwd rond een boom die moest blijven.",
+      "title": "Een kantine-uitbreiding rond een beschermde boom",
+      "summary": "Drie concepten voor een krappe kavel, gepresenteerd aan gemeente en buurt.",
       "art": "plan",
       "image": "/images/tua-exterior.jpg",
       "imageAlt": "Weergave van de glazen uitbreiding bij de Theologische Universiteit Apeldoorn, met houten lamellen en een bakstenen schoorsteen",
@@ -88,8 +88,8 @@
     },
     {
       "id": "qumey",
-      "title": "Qumey",
-      "summary": "Conceptontwerp voor een nieuw circulair productaanbod.",
+      "title": "Een circulair productaanbod zichtbaar gemaakt",
+      "summary": "Ontwerpcriteria, een eerste digitaal concept en één beeld dat het verhaal vertelt.",
       "art": "bars",
       "image": "/images/9c3ad9e4557b4f0d99b94f5e44e3a3c6.jpg",
       "imageAlt": "3D-impressie van het circulaire productaanbod van Qumey",
@@ -106,8 +106,8 @@
     },
     {
       "id": "earth",
-      "title": "Interim management",
-      "summary": "Een bodemonderzoek- en archeologiebedrijf draaiende houden en het daarna beter laten draaien.",
+      "title": "Interim bij een bodemonderzoeks- en archeologiebedrijf",
+      "summary": "De manager vertrok. Het werk moest doordraaien.",
       "art": "flow",
       "image": "/images/interim-management.svg",
       "imageAlt": "Illustratie: verwarde lijnen gaan door een poort en komen als nette parallelle lijnen naar buiten",

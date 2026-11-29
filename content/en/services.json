@@ -10,7 +10,7 @@
     {
       "id": "quick-scan",
       "title": "Quick scan",
-      "text": "In one to two weeks we map where your project or process stalls and what would unblock it fastest. You get a clear picture on one page and a short list of what to do first.",
+      "text": "In one to two weeks we map where your project or process stalls and what would unblock it fastest. You get a clear picture on one page and a short list of what to do first. Fits when a project has been stuck for months and nobody agrees on why.",
       "bullets": [
         "Conversations with the people involved",
         "One-page overview of bottlenecks and options",
@@ -20,7 +20,7 @@
     {
       "id": "sparring",
       "title": "Decision sparring",
-      "text": "A sounding board for the people who have to decide. We bring an outside view, summarise the big picture and help you weigh the options, with attention to the process and to the people it affects.",
+      "text": "A sounding board for the people who have to decide. We bring an outside view, summarise the big picture and help you weigh the options, with attention to the process and to the people it affects. Fits when the options are clear but the choice is not.",
       "bullets": [
         "Preparing and structuring a decision",
         "Aligning stakeholders before the meeting",
@@ -30,7 +30,7 @@
     {
       "id": "sprint",
       "title": "Improvement sprint",
-      "text": "When an improvement needs hands as well as advice, we lead a short sprint with a clear goal and then hand over. This is interim management in its short, focused form.",
+      "text": "When an improvement needs hands as well as advice, we lead a short sprint with a clear goal and then hand over. This is interim management in its short, focused form. Fits when the plan is there and the hands are missing.",
       "bullets": [
         "Fixed goal and duration, usually four to twelve weeks",
         "Keep operations running, find the bottlenecks, automate what repeats",

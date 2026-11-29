@@ -10,7 +10,7 @@
     {
       "id": "quick-scan",
       "title": "Snabbanalys",
-      "text": "På en till två veckor kartlägger vi var ditt projekt eller din process fastnar och vad som snabbast skapar framfart. Du får en tydlig bild på en sida och en kort lista på vad du gör först.",
+      "text": "På en till två veckor kartlägger vi var ditt projekt eller din process fastnar och vad som snabbast skapar framfart. Du får en tydlig bild på en sida och en kort lista på vad du gör först. Passar när ett projekt har stått still i månader och ingen är överens om varför.",
       "bullets": [
         "Samtal med de inblandade",
         "Överblick på en sida över flaskhalsar och alternativ",
@@ -20,7 +20,7 @@
     {
       "id": "sparring",
       "title": "Beslutssparring",
-      "text": "En diskussionspartner för dem som ska fatta beslutet. Vi bidrar med en utomstående blick, sammanfattar helheten och hjälper dig väga alternativen, med fokus på både processen och de människor den berör.",
+      "text": "En diskussionspartner för dem som ska fatta beslutet. Vi bidrar med en utomstående blick, sammanfattar helheten och hjälper dig väga alternativen, med fokus på både processen och de människor den berör. Passar när alternativen är tydliga men valet inte är det.",
       "bullets": [
         "Förbereda och strukturera ett beslut",
         "Få intressenter att dra åt samma håll före mötet",
@@ -30,7 +30,7 @@
     {
       "id": "sprint",
       "title": "Förbättringssprint",
-      "text": "När en förbättring behöver händer och inte bara råd leder vi en kort sprint med ett tydligt mål och lämnar sedan över. Interimsledning i kort, fokuserad form.",
+      "text": "När en förbättring behöver händer och inte bara råd leder vi en kort sprint med ett tydligt mål och lämnar sedan över. Interimsledning i kort, fokuserad form. Passar när planen finns men händerna saknas.",
       "bullets": [
         "Fast mål och tidsram, oftast fyra till tolv veckor",
         "Hålla verksamheten igång, hitta flaskhalsar, automatisera det som upprepas",

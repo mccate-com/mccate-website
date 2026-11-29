@@ -1,16 +1,15 @@
 {
   "seo": {
-    "title": "Short, Sharp Help for Complex Projects | McCate & Company",
-    "description": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation projects. People at the center. Netherlands and Sweden."
+    "title": "Short assignments for stuck projects | McCate & Company",
+    "description": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation, from a technical, design and business background. Netherlands and Sweden."
   },
   "hero": {
     "lines": [
-      "Short, sharp",
-      "help to get",
+      "We get stuck",
       "projects",
-      "moving."
+      "moving again."
     ],
-    "intro": "Quick scans, decision sparring and short improvement sprints for spatial development and innovation. Decisions are made by people, so we start there.",
+    "intro": "Short assignments in spatial development and innovation, in the Netherlands and Sweden. We look at what is technically possible and what works for the business.",
     "button": "Start a conversation",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
@@ -20,23 +19,23 @@
     {
       "anchor": "quick-scan",
       "title": "Quick scan",
-      "text": "One to two weeks. Where does it stall, what unblocks the most, and what do we do first?"
+      "text": "Two weeks. Where does it stall, and what do we do first?"
     },
     {
       "anchor": "sparring",
       "title": "Decision sparring",
-      "text": "A sounding board for directors and teams facing a hard choice, with an eye for both the process and the people."
+      "text": "An outside view before you make a hard choice."
     },
     {
       "anchor": "sprint",
       "title": "Improvement sprint",
-      "text": "A few weeks, a clear goal, then handover. Hands-on leadership without months of operations."
+      "text": "Four to twelve weeks in your team on one clear goal, then a clean handover."
     }
   ],
   "workHeading": "Selected work",
   "allCases": "All cases",
-  "mission": "Projects move when people trust each other. We build that trust with clear language and real connection.",
-  "cta": "Tell us where your project is stuck. We reply in plain language.",
+  "mission": "We know both sides: design and technology, and business. So we can talk to the designer and to the director, and translate between them.",
+  "cta": "Tell us where your project is stuck. We reply within a couple of working days.",
   "facts": [
     {
       "label": "Focus",
@@ -48,7 +47,7 @@
     },
     {
       "label": "Approach",
-      "value": "Short, focused, people first"
+      "value": "Short, concrete, design and business"
     }
   ],
   "feature": {
