@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Korta uppdrag för fastkörda projekt | McCate & Company",
-    "description": "Strategiska och kreativa råd i samhällsbyggnads- och affärsfrågor: snabbanalys, beslutssparring och konceptsprintar. Nederländerna och Sverige."
+    "description": "Strategiska och kreativa råd för företag: snabbanalys, beslutssparring och konceptsprintar, med en konkret plan för hur. Nederländerna och Sverige."
   },
   "hero": {
     "lines": [
@@ -10,17 +10,17 @@
       "projekt att",
       "röra sig igen."
     ],
-    "intro": "Strategiska och kreativa råd i samhällsbyggnads- och affärsfrågor, i Nederländerna och Sverige. Vi växlar mellan design, teknik, affärer och människorna runt bordet.",
+    "intro": "Strategiska och kreativa råd för företag, med en konkret plan för hur. För finansiella, personalrelaterade, design- och samhällsbyggnadsfrågor, i Nederländerna och Sverige.",
     "button": "Starta ett samtal",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
-  "statement": "De flesta projekt fastnar inte på kunskap. De fastnar på oklara val och människor som ännu inte drar åt samma håll. Vi hittar nästa beslut och gör det enkelt att fatta.",
+  "statement": "De flesta projekt fastnar inte på kunskap. De fastnar på oklara val och människor som inte är överens än. Vi hittar nästa beslut, gör det lätt att fatta och arbetar fram hur det ska göras.",
   "servicesHeading": "Så hjälper vi",
   "services": [
     {
       "anchor": "quick-scan",
       "title": "Snabbanalys",
-      "text": "Två veckor. Var fastnar det, och vad gör vi först?"
+      "text": "En till två dagar, beroende på frågan. Var fastnar det, och vad gör vi först?"
     },
     {
       "anchor": "sparring",
@@ -35,12 +35,12 @@
   ],
   "workHeading": "Utvalt arbete",
   "allCases": "Alla case",
-  "mission": "Vi känner båda sidorna: design och teknik, och affärer. Därför kan vi växla mellan designern, direktören och kommunen och hålla alla med ombord.",
+  "mission": "Vi känner båda sidorna: design och teknik, och affärer. Därför kan vi växla mellan designern, direktören och teamet och hålla alla med ombord.",
   "cta": "Berätta var ert projekt har fastnat. Vi svarar inom ett par arbetsdagar.",
   "facts": [
     {
       "label": "Fokus",
-      "value": "Samhällsbyggnads- och affärsfrågor"
+      "value": "Finansiella, personal-, design- och samhällsbyggnadsfrågor"
     },
     {
       "label": "Var",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Arbetssätt",
-      "value": "Kort, kreativt, strategiskt"
+      "value": "Kort, kreativt, konkret"
     }
   ],
   "feature": {

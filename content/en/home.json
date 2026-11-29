@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Short assignments for stuck projects | McCate & Company",
-    "description": "Strategic and creative advice for spatial and business challenges: quick scans, decision sparring and concept sprints. Netherlands and Sweden."
+    "description": "Strategic and creative advice for companies: quick scans, decision sparring and concept sprints, with the how worked out. Netherlands and Sweden."
   },
   "hero": {
     "lines": [
@@ -9,17 +9,17 @@
       "projects",
       "moving again."
     ],
-    "intro": "Strategic and creative advice for spatial and business challenges, in the Netherlands and Sweden. We switch between design, technology, business and the people around the table.",
+    "intro": "Strategic and creative advice for companies, with the how worked out. For financial, people, design and spatial questions, in the Netherlands and Sweden.",
     "button": "Start a conversation",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
-  "statement": "Most projects do not stall on knowledge. They stall on unclear choices and people who are not yet aligned. We find the next decision and make it easy to take.",
+  "statement": "Most projects do not stall on knowledge. They stall on unclear choices and people who are not yet aligned. We find the next decision, make it easy to take and work out how to do it.",
   "servicesHeading": "How we help",
   "services": [
     {
       "anchor": "quick-scan",
       "title": "Quick scan",
-      "text": "Two weeks. Where does it stall, and what do we do first?"
+      "text": "One to two days, depending on the question. Where does it stall, and what do we do first?"
     },
     {
       "anchor": "sparring",
@@ -34,12 +34,12 @@
   ],
   "workHeading": "Selected work",
   "allCases": "All cases",
-  "mission": "We know both sides: design and technology, and business. So we can switch between the designer, the director and the municipality, and keep everyone on board.",
+  "mission": "We know both sides: design and technology, and business. So we can switch between the designer, the director and the team, and keep everyone on board.",
   "cta": "Tell us where your project is stuck. We reply within a couple of working days.",
   "facts": [
     {
       "label": "Focus",
-      "value": "Spatial and business challenges"
+      "value": "Financial, people, design and spatial questions"
     },
     {
       "label": "Where",
@@ -47,7 +47,7 @@
     },
     {
       "label": "Approach",
-      "value": "Short, creative, strategic"
+      "value": "Short, creative, concrete"
     }
   ],
   "feature": {

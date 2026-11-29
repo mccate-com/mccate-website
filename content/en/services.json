@@ -10,11 +10,11 @@
     {
       "id": "quick-scan",
       "title": "Quick scan",
-      "text": "In one to two weeks we map where your project or process stalls and what would unblock it fastest. You get a clear picture on one page and a short list of what to do first. Fits when a project has been stuck for months and nobody agrees on why.",
+      "text": "In one to two days, depending on the question, we map where your project or process stalls and what would unblock it fastest. You get a clear picture on one page and a short list of what to do first, including how. Fits when a project has been stuck for months and nobody agrees on why.",
       "bullets": [
         "Conversations with the people involved",
         "One-page overview of bottlenecks and options",
-        "Recommended first steps, ranked by impact"
+        "Recommended first steps, with the how"
       ]
     },
     {
@@ -39,5 +39,5 @@
       ]
     }
   ],
-  "cta": "Not sure which fits? Describe your situation and we will tell you what we would do first."
+  "cta": "Not sure which fits? Describe your situation and we will tell you what we would do first. Where needed we bring in specialists from our network."
 }

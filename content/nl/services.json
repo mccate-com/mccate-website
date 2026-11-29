@@ -10,11 +10,11 @@
     {
       "id": "quick-scan",
       "title": "Quickscan",
-      "text": "In een tot twee weken brengen we in kaart waar je project of proces vastloopt en wat het snelst ruimte maakt. Je krijgt een helder beeld op één pagina en een korte lijst met wat je eerst doet. Past als een project al maanden vastzit en niemand het eens is over de reden.",
+      "text": "In een tot twee dagen, afhankelijk van de vraag, brengen we in kaart waar je project of proces vastloopt en wat het snelst ruimte maakt. Je krijgt een helder beeld op één pagina en een korte lijst met wat je eerst doet, inclusief hoe. Past als een project al maanden vastzit en niemand het eens is over de reden.",
       "bullets": [
         "Gesprekken met de betrokkenen",
         "Overzicht op één pagina van knelpunten en opties",
-        "Aanbevolen eerste stappen, gerangschikt op impact"
+        "Aanbevolen eerste stappen, inclusief hoe"
       ]
     },
     {
@@ -39,5 +39,5 @@
       ]
     }
   ],
-  "cta": "Niet zeker wat past? Beschrijf je situatie en we vertellen wat we als eerste zouden doen."
+  "cta": "Niet zeker wat past? Beschrijf je situatie en we vertellen wat we als eerste zouden doen. Waar nodig halen we specialisten uit ons netwerk erbij."
 }

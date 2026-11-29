@@ -10,11 +10,11 @@
     {
       "id": "quick-scan",
       "title": "Snabbanalys",
-      "text": "På en till två veckor kartlägger vi var ditt projekt eller din process fastnar och vad som snabbast skapar framfart. Du får en tydlig bild på en sida och en kort lista på vad du gör först. Passar när ett projekt har stått still i månader och ingen är överens om varför.",
+      "text": "På en till två dagar, beroende på frågan, kartlägger vi var ert projekt eller er process fastnar och vad som snabbast skapar rörelse. Ni får en tydlig bild på en sida och en kort lista över vad ni gör först, inklusive hur. Passar när ett projekt har stått still i månader och ingen är överens om varför.",
       "bullets": [
         "Samtal med de inblandade",
         "Överblick på en sida över flaskhalsar och alternativ",
-        "Rekommenderade första steg, rangordnade efter effekt"
+        "Rekommenderade första steg, inklusive hur"
       ]
     },
     {
@@ -39,5 +39,5 @@
       ]
     }
   ],
-  "cta": "Osäker på vad som passar? Beskriv din situation så berättar vi vad vi skulle göra först."
+  "cta": "Osäker på vad som passar? Beskriv din situation så berättar vi vad vi skulle göra först. Vid behov tar vi in specialister ur vårt nätverk."
 }

@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Korte opdrachten voor vastgelopen projecten | McCate & Company",
-    "description": "Strategisch en creatief advies voor ruimtelijke en zakelijke vraagstukken: quickscans, beslissingssparring en conceptsprints. Nederland en Zweden."
+    "description": "Strategisch en creatief advies voor bedrijven: quickscans, beslissingssparring en conceptsprints, met een concrete invulling van het hoe. Nederland en Zweden."
   },
   "hero": {
     "lines": [
@@ -10,17 +10,17 @@
       "projecten weer",
       "in beweging."
     ],
-    "intro": "Strategisch en creatief advies voor ruimtelijke en zakelijke vraagstukken, in Nederland en Zweden. We schakelen tussen ontwerp, techniek, business en de mensen aan tafel.",
+    "intro": "Strategisch en creatief advies voor bedrijven, met een concrete invulling van het hoe. Voor financiële, personele, ontwerp- en ruimtelijke vraagstukken, in Nederland en Zweden.",
     "button": "Start een gesprek",
     "image": "/images/7bf13e1e5ae245c4bd6f133e99ca826f.jpg"
   },
-  "statement": "De meeste projecten lopen niet vast op kennis. Ze lopen vast op onduidelijke keuzes en mensen die nog niet op één lijn zitten. We zoeken de volgende beslissing en maken die makkelijk om te nemen.",
+  "statement": "De meeste projecten lopen niet vast op kennis. Ze lopen vast op onduidelijke keuzes en mensen die nog niet op één lijn zitten. We zoeken de volgende beslissing, maken die makkelijk om te nemen en werken uit hoe je het aanpakt.",
   "servicesHeading": "Hoe we helpen",
   "services": [
     {
       "anchor": "quick-scan",
       "title": "Quickscan",
-      "text": "Twee weken. Waar loopt het vast en wat doen we eerst?"
+      "text": "Een tot twee dagen, afhankelijk van de vraag. Waar loopt het vast en wat doen we eerst?"
     },
     {
       "anchor": "sparring",
@@ -35,12 +35,12 @@
   ],
   "workHeading": "Geselecteerd werk",
   "allCases": "Alle cases",
-  "mission": "We kennen beide kanten: ontwerp en techniek, en business. Daardoor schakelen we tussen de ontwerper, de directeur en de gemeente, en houden we iedereen aan boord.",
+  "mission": "We kennen beide kanten: ontwerp en techniek, en business. Daardoor schakelen we tussen de ontwerper, de directeur en het team, en houden we iedereen aan boord.",
   "cta": "Vertel ons waar je project vastloopt. We reageren binnen een paar werkdagen.",
   "facts": [
     {
       "label": "Focus",
-      "value": "Ruimtelijke en zakelijke vraagstukken"
+      "value": "Financiële, personele, ontwerp- en ruimtelijke vraagstukken"
     },
     {
       "label": "Waar",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Aanpak",
-      "value": "Kort, creatief, strategisch"
+      "value": "Kort, creatief, concreet"
     }
   ],
   "feature": {
