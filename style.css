@@ -543,3 +543,8 @@ p:last-child { margin-bottom: 0; }
 .case-big .logos { margin-top: var(--s3); }
 .case-big:last-child { padding-bottom: var(--s5); }
 @media (max-width: 899px) { .case-big dl { grid-template-columns: 1fr; } .case-big dt { padding-bottom: 0; border-bottom: 0; } }
+
+/* Tiles follow the format of the images (16:9) so nothing is cropped awkwardly */
+.work-img, .work.w0 .work-img, .work.w1 .work-img, .work.w2 .work-img, .work.w3 .work-img { aspect-ratio: 16 / 9 !important; }
+.work.w1, .work.w3 { margin-top: var(--s4); }
+.works { gap: var(--s5) clamp(16px, 2vw, 32px); }
