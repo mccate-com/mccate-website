@@ -76,6 +76,16 @@ function layout(lang, key, bodyHtml) {
     areaServed: ['NL', 'SE'], telephone: site.phoneRaw, email: site.email
   })}</script>` : '';
   const firstBand = (bodyHtml.match(/<div class="band">[\s\S]*?<div class="wrap">/) || [''])[0];
+  const autoLang = (key === 'home' && lang === DEFAULT) ? `  <script>
+  (function () {
+    try {
+      if (location.pathname !== '/' || /(?:^|; )mc_lang=/.test(document.cookie)) return;
+      var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
+      if (l === 'nl' || l === 'sv') { document.cookie = 'mc_lang=' + l + ';path=/;max-age=31536000;samesite=lax'; location.replace('/' + l + '/'); }
+    } catch (e) {}
+  })();
+  </script>
+` : '';
   const light = firstBand !== '' && !/<img /.test(firstBand);
   return `<!doctype html>
 <html lang="${lang}">
@@ -97,7 +107,7 @@ ${alts}
   <meta name="theme-color" content="#e0241b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">${jsonld}
-</head>
+${autoLang}</head>
 <body${light ? ' class="light"' : ''}>
   <a class="skip" href="#main">${esc(site.skip)}</a>
   <header class="hdr">
@@ -129,7 +139,7 @@ ${bodyHtml}
   (function () {
     document.querySelectorAll('.lang a').forEach(function (a) {
       a.addEventListener('click', function () {
-        try { document.cookie = 'nf_lang=' + a.getAttribute('hreflang') + ';path=/;max-age=31536000;samesite=lax'; } catch (e) {}
+        try { document.cookie = 'mc_lang=' + a.getAttribute('hreflang') + ';path=/;max-age=31536000;samesite=lax'; } catch (e) {}
       });
     });
     var form = document.querySelector('form.form');
