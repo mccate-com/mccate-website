@@ -112,6 +112,7 @@ collections:
               - { label: Challenge, name: challenge, widget: string }
               - { label: Approach, name: approach, widget: string }
               - { label: Result, name: result, widget: string }
+              - { label: "Label for 'more' (expands challenge and approach)", name: more, widget: string, required: false }
           - label: Cases
             name: cases
             widget: list
@@ -178,6 +179,20 @@ collections:
           - { label: Top photo, name: image, widget: image, required: false }
           - { label: Label for phone, name: phoneLabel, widget: string }
           - { label: Label for location, name: basedLabel, widget: string }
+          - label: Contact form
+            name: form
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Name label, name: name, widget: string }
+              - { label: Email label, name: email, widget: string }
+              - { label: Company label, name: company, widget: string }
+              - { label: Message label, name: message, widget: string }
+              - { label: Send button, name: send, widget: string }
+              - { label: Sending text, name: sending, widget: string }
+              - { label: Success message, name: success, widget: string }
+              - { label: Error message, name: error, widget: string }
+              - { label: "Text above direct contact details", name: or_, widget: string }
 
       - name: site
         label: "Site-wide (menu, contact details, footer)"
@@ -312,6 +327,7 @@ collections:
               - { label: Challenge, name: challenge, widget: string }
               - { label: Approach, name: approach, widget: string }
               - { label: Result, name: result, widget: string }
+              - { label: "Label for 'more' (expands challenge and approach)", name: more, widget: string, required: false }
           - label: Cases
             name: cases
             widget: list
@@ -378,6 +394,20 @@ collections:
           - { label: Top photo, name: image, widget: image, required: false }
           - { label: Label for phone, name: phoneLabel, widget: string }
           - { label: Label for location, name: basedLabel, widget: string }
+          - label: Contact form
+            name: form
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Name label, name: name, widget: string }
+              - { label: Email label, name: email, widget: string }
+              - { label: Company label, name: company, widget: string }
+              - { label: Message label, name: message, widget: string }
+              - { label: Send button, name: send, widget: string }
+              - { label: Sending text, name: sending, widget: string }
+              - { label: Success message, name: success, widget: string }
+              - { label: Error message, name: error, widget: string }
+              - { label: "Text above direct contact details", name: or_, widget: string }
 
       - name: site
         label: "Site-wide (menu, contact details, footer)"
@@ -512,6 +542,7 @@ collections:
               - { label: Challenge, name: challenge, widget: string }
               - { label: Approach, name: approach, widget: string }
               - { label: Result, name: result, widget: string }
+              - { label: "Label for 'more' (expands challenge and approach)", name: more, widget: string, required: false }
           - label: Cases
             name: cases
             widget: list
@@ -578,6 +609,20 @@ collections:
           - { label: Top photo, name: image, widget: image, required: false }
           - { label: Label for phone, name: phoneLabel, widget: string }
           - { label: Label for location, name: basedLabel, widget: string }
+          - label: Contact form
+            name: form
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Name label, name: name, widget: string }
+              - { label: Email label, name: email, widget: string }
+              - { label: Company label, name: company, widget: string }
+              - { label: Message label, name: message, widget: string }
+              - { label: Send button, name: send, widget: string }
+              - { label: Sending text, name: sending, widget: string }
+              - { label: Success message, name: success, widget: string }
+              - { label: Error message, name: error, widget: string }
+              - { label: "Text above direct contact details", name: or_, widget: string }
 
       - name: site
         label: "Site-wide (menu, contact details, footer)"

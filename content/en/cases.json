@@ -10,7 +10,8 @@
     "client": "Client",
     "challenge": "Challenge",
     "approach": "Approach",
-    "result": "Result"
+    "result": "Result",
+    "more": "How we did it"
   },
   "cases": [
     {

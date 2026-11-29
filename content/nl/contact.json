@@ -7,5 +7,17 @@
   "sub": "Vertel ons waar je project vastloopt. We reageren binnen een paar werkdagen.",
   "image": "/images/303029f21c8e4cecaef5e8b3a4e67dbf.jpg",
   "phoneLabel": "Telefoon",
-  "basedLabel": "Gevestigd in"
+  "basedLabel": "Gevestigd in",
+  "form": {
+    "heading": "Stuur een bericht",
+    "name": "Naam",
+    "email": "E-mail",
+    "company": "Bedrijf (optioneel)",
+    "message": "Waar loopt je project vast?",
+    "send": "Versturen",
+    "sending": "Versturen…",
+    "success": "Bedankt. We reageren binnen een paar werkdagen.",
+    "error": "Er ging iets mis. Mail ons gerust direct.",
+    "or_": "Of neem direct contact op"
+  }
 }

@@ -1,3 +1,7 @@
+# Send Dutch and Swedish browsers to their language (an explicit choice sets the nf_lang cookie, see the language switcher)
+/  /nl/  302!  Language=nl
+/  /sv/  302!  Language=sv
+
 # 301 redirects from the old Wix URLs
 /copy-of-02-projects          /cases/     301
 /s-projects-side-by-side      /cases/     301

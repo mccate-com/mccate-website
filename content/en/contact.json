@@ -7,5 +7,17 @@
   "sub": "Tell us where your project is stuck. We reply within a couple of working days.",
   "image": "/images/303029f21c8e4cecaef5e8b3a4e67dbf.jpg",
   "phoneLabel": "Phone",
-  "basedLabel": "Based in"
+  "basedLabel": "Based in",
+  "form": {
+    "heading": "Send a message",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company (optional)",
+    "message": "Where is your project stuck?",
+    "send": "Send",
+    "sending": "Sending…",
+    "success": "Thank you. We will reply within a couple of working days.",
+    "error": "Something went wrong. Please email us directly.",
+    "or_": "Or reach us directly"
+  }
 }

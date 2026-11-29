@@ -7,5 +7,17 @@
   "sub": "Berätta var ditt projekt har fastnat. Vi svarar inom ett par arbetsdagar.",
   "image": "/images/303029f21c8e4cecaef5e8b3a4e67dbf.jpg",
   "phoneLabel": "Telefon",
-  "basedLabel": "Baserad i"
+  "basedLabel": "Baserad i",
+  "form": {
+    "heading": "Skicka ett meddelande",
+    "name": "Namn",
+    "email": "E-post",
+    "company": "Företag (valfritt)",
+    "message": "Var har ert projekt fastnat?",
+    "send": "Skicka",
+    "sending": "Skickar…",
+    "success": "Tack. Vi svarar inom ett par arbetsdagar.",
+    "error": "Något gick fel. Mejla oss gärna direkt.",
+    "or_": "Eller kontakta oss direkt"
+  }
 }

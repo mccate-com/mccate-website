@@ -125,6 +125,26 @@ ${bodyHtml}
       <p class="fine">&copy; ${new Date().getFullYear()} ${esc(site.brand)} &amp; Company${site.kvk ? ` &middot; ${esc(site.kvkLabel)} ${esc(site.kvk)} &middot; ${esc(site.vatLabel)} ${esc(site.vat)}` : ''}</p>
     </div>
   </footer>
+  <script>
+  (function () {
+    document.querySelectorAll('.lang a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { document.cookie = 'nf_lang=' + a.getAttribute('hreflang') + ';path=/;max-age=31536000;samesite=lax'; } catch (e) {}
+      });
+    });
+    var form = document.querySelector('form.form');
+    if (!form || !window.fetch) return;
+    var status = form.querySelector('.form-status'), btn = form.querySelector('button');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var label = btn.textContent; btn.disabled = true; btn.textContent = form.dataset.sending; status.textContent = '';
+      fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); status.textContent = form.dataset.success; status.className = 'form-status ok'; })
+        .catch(function () { status.textContent = form.dataset.error; status.className = 'form-status err'; })
+        .then(function () { btn.disabled = false; btn.textContent = label; });
+    });
+  })();
+  </script>
 </body>
 </html>
 `;
@@ -213,6 +233,12 @@ ${tiles}
       </div>
     </section>
 
+    <section class="signoff">
+      <div class="wrap">
+        ${data[lang].about.portrait ? `<a class="sign" href="${urlFor(lang, 'about')}"><img src="${esc(data[lang].about.portrait)}" alt="${esc(data[lang].about.portraitAlt || '')}" width="72" height="72" loading="lazy"><span><strong>${esc(site.founder)}</strong><br>${esc(data[lang].about.role || '')}</span></a>` : ''}
+      </div>
+    </section>
+
 ${emailLine(site, h.cta)}`;
   },
 
@@ -243,14 +269,17 @@ ${emailLine(site, s.cta, true)}`;
     const { cases: c } = data[lang];
     const L = c.labels || {};
     const items = (c.cases || []).map((x, i, arr) => {
-      const rows = ['client', 'challenge', 'approach', 'result'].filter(k => (x[k] || '').trim())
-        .map(k => `              <dt>${esc(L[k] || k)}</dt><dd>${esc(x[k])}</dd>`).join('\n');
+      const row = k => `              <dt>${esc(L[k] || k)}</dt><dd>${esc(x[k])}</dd>`;
+      const has = k => (x[k] || '').trim();
+      const rows = ['client', 'result'].filter(has).map(row).join('\n');
+      const more = ['challenge', 'approach'].filter(has).map(row).join('\n');
       return `        <article class="case-big" id="${esc(x.id)}"${i === arr.length - 1 ? ' style="border-bottom:2px solid var(--ink)"' : ''}>
           <div class="art" style="background:${artBg(x.art)}">${caseVisual(x, 'wide')}</div>
           <div>
             <h2>${esc(x.title)}</h2>
             <p>${esc(x.summary)}</p>
 ${rows ? `            <dl>\n${rows}\n            </dl>` : ''}
+${more ? `            <details class="case-more"><summary>${esc(L.more || 'More')}</summary>\n            <dl>\n${more}\n            </dl></details>` : ''}
 ${(x.logos || []).filter(g => g && g.image).length ? `            <div class="logos">${x.logos.filter(g => g && g.image).map(g => `<img src="${esc(g.image)}" alt="${esc(g.alt || '')}" loading="lazy">`).join('')}</div>\n` : ''}          </div>
 ${(x.gallery || []).filter(g => g && g.image).length ? `          <div class="gallery${x.gallery.some(g => g && g.fit === 'contain') ? ' contain' : ''}">\n${x.gallery.filter(g => g && g.image).map(g => `            <img src="${esc(g.image)}" alt="${esc(g.alt || x.title)}" loading="lazy">`).join('\n')}\n          </div>\n` : ''}        </article>`;
     }).join('\n');
@@ -288,16 +317,32 @@ ${a.linkedinLabel ? `          <p><a href="${esc(data[lang].site.linkedin)}" rel
 
   contact(lang) {
     const { site, contact: c } = data[lang];
+    const f = c.form || {};
     return `${band(c.title, c.sub, c.image)}
 
     <section>
-      <div class="wrap">
-        <a class="cta-line" href="mailto:${esc(site.email)}">${esc(site.email)}</a>
-        <ul class="contact-list">
-          <li><span>${esc(c.phoneLabel)}</span><a href="tel:${esc(site.phoneRaw)}">${esc(site.phone)}</a></li>
-          <li><span>LinkedIn</span><a href="${esc(site.linkedin)}" rel="noopener">${esc(site.founder)}</a></li>
-          <li><span>${esc(c.basedLabel)}</span>${esc(site.location)}</li>
-        </ul>
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          ${f.or_ ? `<p class="cta-sub">${esc(f.or_)}</p>` : ''}
+          <a class="cta-line" href="mailto:${esc(site.email)}">${esc(site.email)}</a>
+          <ul class="contact-list">
+            <li><span>${esc(c.phoneLabel)}</span><a href="tel:${esc(site.phoneRaw)}">${esc(site.phone)}</a></li>
+            <li><span>LinkedIn</span><a href="${esc(site.linkedin)}" rel="noopener">${esc(site.founder)}</a></li>
+            <li><span>${esc(c.basedLabel)}</span>${esc(site.location)}</li>
+          </ul>
+        </div>
+${f.send ? `        <form class="form" name="contact" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" data-sending="${esc(f.sending)}" data-success="${esc(f.success)}" data-error="${esc(f.error)} ${esc(site.email)}">
+          <h2>${esc(f.heading)}</h2>
+          <input type="hidden" name="form-name" value="contact">
+          <input type="hidden" name="language" value="${lang}">
+          <p class="hp" aria-hidden="true"><label>Do not fill this in <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label>${esc(f.name)}<input name="name" type="text" required autocomplete="name"></label>
+          <label>${esc(f.email)}<input name="email" type="email" required autocomplete="email"></label>
+          <label>${esc(f.company)}<input name="company" type="text" autocomplete="organization"></label>
+          <label>${esc(f.message)}<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit">${esc(f.send)}</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>` : ''}
       </div>
     </section>`;
   }
@@ -334,6 +379,15 @@ for (const lang of LANGS) {
   html = html.replace(/<link rel="(canonical|alternate)"[^>]*>\n?/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
     .replace(/<title>[^<]*<\/title>/, '<title>Page not found | McCate &amp; Company</title>').replace('</head>', '  <meta name="robots" content="noindex">\n</head>');
   fs.writeFileSync(path.join(OUT, '404.html'), html);
+}
+{
+  fs.mkdirSync(path.join(OUT, 'thanks'), { recursive: true });
+  const body = band('Thank you', 'Bedankt. Tack. We will reply within a couple of working days.', null) +
+    `\n    <section style="padding-top:0"><div class="wrap"><a class="cta-line" href="/">mccate.com</a></div></section>`;
+  let html = layout(DEFAULT, 'home', body);
+  html = html.replace(/<link rel="(canonical|alternate)"[^>]*>\n?/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+    .replace(/<title>[^<]*<\/title>/, '<title>Thank you | McCate &amp; Company</title>').replace('</head>', '  <meta name="robots" content="noindex">\n</head>');
+  fs.writeFileSync(path.join(OUT, 'thanks', 'index.html'), html);
 }
 const copy = (src, dst) => { if (fs.existsSync(src)) fs.cpSync(src, dst, { recursive: true }); };
 copy(path.join(ROOT, 'style.css'), path.join(OUT, 'style.css'));

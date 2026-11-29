@@ -551,3 +551,47 @@ p:last-child { margin-bottom: 0; }
 .facts { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 899px) { .facts { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .facts { grid-template-columns: 1fr; } }
+
+/* ===== Cases: result first, challenge and approach on request ===== */
+.case-more { margin-top: var(--s3); }
+.case-more summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 12px; font-weight: 600; padding: 8px 0; border-bottom: 1px solid var(--ink); }
+.case-more summary::-webkit-details-marker { display: none; }
+.case-more summary::after { content: "+"; font-size: 1.3em; line-height: 1; color: var(--red); }
+.case-more[open] summary::after { content: "\2212"; }
+.case-more[open] summary { margin-bottom: var(--s2); }
+.case-more dl { margin-top: var(--s2); }
+
+/* ===== Small portrait before the final call to action ===== */
+.signoff { padding: 0; }
+.signoff .sign { display: inline-flex; align-items: center; gap: var(--s2); color: var(--ink); text-decoration: none; font-size: .95rem; line-height: 1.4; }
+.signoff .sign img { width: 72px; height: 72px; object-fit: cover; object-position: 50% 22%; border-radius: 50%; filter: grayscale(1); }
+.signoff .sign span { color: var(--ink-soft); }
+.signoff .sign strong { color: var(--ink); font-weight: 600; }
+.signoff .sign:hover strong { color: var(--red); }
+
+/* ===== Contact page: details left, form right ===== */
+.contact-grid { display: grid; gap: var(--s5) 0; }
+.contact-info .cta-line { font-size: clamp(1.5rem, 2.6vw, 2.4rem); }
+.form { display: grid; gap: var(--s3); align-content: start; }
+.form h2 { font-size: clamp(1.4rem, 2vw, 1.8rem); font-weight: 600; letter-spacing: -0.02em; margin: 0; }
+.form label { display: grid; gap: 8px; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+.form input, .form textarea { font: inherit; font-size: 1.1rem; letter-spacing: 0; text-transform: none; font-weight: 400; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 10px 0; width: 100%; }
+.form textarea { resize: vertical; min-height: 7em; line-height: 1.6; }
+.form input:focus, .form textarea:focus { outline: 0; border-bottom-color: var(--red); box-shadow: 0 1px 0 var(--red); }
+.form button { justify-self: start; font: inherit; font-weight: 600; background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 16px 36px; cursor: pointer; transition: background .2s; }
+.form button:hover { background: var(--red); }
+.form button:disabled { opacity: .6; cursor: default; }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { margin: 0; min-height: 1.5em; }
+.form-status.ok { color: var(--ink); }
+.form-status.err { color: var(--red); }
+@media (min-width: 900px) {
+  .contact-grid { grid-template-columns: repeat(12, 1fr); column-gap: clamp(16px, 2vw, 32px); }
+  .contact-info { grid-column: 1 / span 5; }
+  .form { grid-column: 8 / span 5; }
+}
+.mission { padding-bottom: var(--s5); }
+.signoff { padding: 0 0 var(--s3) !important; }
+.signoff + section { padding-top: var(--s3) !important; }
+.contact-info .contact-list { border-top: 0; margin-top: var(--s3); }
+.case-more[open] summary { border-bottom-color: transparent; }
