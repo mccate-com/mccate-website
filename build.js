@@ -75,7 +75,8 @@ function layout(lang, key, bodyHtml) {
     url: BASE + '/', description: seo.description, founder: { '@type': 'Person', name: site.founder },
     areaServed: ['NL', 'SE'], telephone: site.phoneRaw, email: site.email
   })}</script>` : '';
-  const light = /<div class="band">\s*<div class="wrap">/.test(bodyHtml);
+  const firstBand = (bodyHtml.match(/<div class="band">[\s\S]*?<div class="wrap">/) || [''])[0];
+  const light = firstBand !== '' && !/<img /.test(firstBand);
   return `<!doctype html>
 <html lang="${lang}">
 <head>
