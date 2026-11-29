@@ -401,3 +401,61 @@ section:nth-of-type(1) .statement::before { width: 48px; height: 3px; margin-bot
   section { padding: clamp(72px, 16vw, 120px) 0; }
 }
 @media (max-width: 860px) { .case-big, .case-big:nth-child(even) { grid-template-columns: 1fr; } }
+
+/* ===== Gestalt pass =====
+   Proximity: spacing scale, small inside a group, large between groups.
+   Alignment / continuity: two vertical axes (A = left edge, B = column 8 of 12) used by everything.
+   Similarity: equal tiles, every case built the same way.
+   Common region: hairlines enclose each group; whitespace is the figure's ground. */
+:root { --in: 12px; --grp: clamp(32px, 4vw, 56px); --sec: clamp(96px, 13vw, 200px); }
+
+/* Proximity inside groups: label, title and text sit tight */
+.work .no, .case-big h2::before, .svc h2::before, .index-row h3::before { margin-bottom: var(--in); }
+.work-cap { padding-top: 16px; }
+.work p, .case-big h2 { margin-top: var(--in); margin-bottom: var(--in); }
+.case-big dl { margin-top: var(--grp); }
+
+/* One 12-column system for rows: A = col 1, B = col 8 */
+@media (min-width: 900px) {
+  .index-row, .svc, .case-big { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: clamp(16px, 2vw, 32px); }
+  .index-row > :first-child, .svc > :first-child { grid-column: 1 / span 6; }
+  .index-row > :last-child, .svc > :last-child { grid-column: 8 / span 5; }
+
+  /* Cases: same pattern every time (media on axis A, text on axis B), no alternation */
+  .case-big, .case-big:nth-child(even) { grid-template-columns: repeat(12, 1fr); align-items: start; }
+  .case-big > .art, .case-big:nth-child(even) > .art { grid-column: 1 / span 6; grid-row: 1; }
+  .case-big > div:not(.art):not(.gallery), .case-big:nth-child(even) > div:not(.art):not(.gallery) { grid-column: 8 / span 5; grid-row: 1 / span 2; }
+  /* Gallery belongs to its image: same column, directly beneath, small gap */
+  .case-big > .gallery { grid-column: 1 / span 6; grid-row: 2; align-self: start; margin-top: var(--in);
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: var(--in); }
+  .case-big > .gallery img { aspect-ratio: 4 / 3; }
+  .case-big > .gallery.contain { grid-template-columns: repeat(3, 1fr); }
+
+  /* Work tiles: identical size on two axes, constant offset on the right column */
+  .works { gap: var(--sec) clamp(16px, 2vw, 32px); }
+  .work.w0, .work.w2 { grid-column: 1 / span 5; margin-top: 0; }
+  .work.w1, .work.w3 { grid-column: 8 / span 5; margin-top: clamp(80px, 12vw, 180px); }
+  .work.w2 { margin-top: calc(-1 * clamp(80px, 12vw, 180px) + var(--sec) * 0); }
+  .work.w0 .work-img, .work.w1 .work-img, .work.w2 .work-img, .work.w3 .work-img { aspect-ratio: 4 / 5; }
+
+  /* Feature image: spans from axis A to the right content edge, same edges as the text above and below */
+  .bleed { max-width: none; padding: 0; margin-left: 16.66%; margin-right: var(--gutter); }
+  .bleed a, .bleed figcaption { width: 100%; }
+  .bleed img { aspect-ratio: 16 / 9; }
+}
+/* Groups apart: space between cases bigger than inside a case */
+.case-big { padding: var(--sec) 0 0; border-top: 1px solid var(--line); }
+.case-big:first-child { padding-top: var(--grp); }
+.case-big:last-child { padding-bottom: var(--sec); border-bottom: 0 !important; }
+.index-row, .svc { padding: var(--grp) 0; }
+.band + section, .band + .wrap { padding-top: 0; }
+.facts div { padding-top: var(--in); }
+@media (min-width: 900px) { .facts { margin-right: 0; } }
+
+/* Gestalt fixes: gallery hugs its image; feature image shares the text axis */
+@media (min-width: 900px) {
+  .case-big, .case-big:nth-child(even) { grid-template-rows: auto 1fr; }
+  .bleed { max-width: var(--max); margin: 0 auto clamp(96px, 14vw, 220px); padding: 0 var(--gutter); }
+  .bleed a, .bleed figcaption { width: auto; margin-left: 16.66%; max-width: none; padding-left: 0; padding-right: 0; }
+}
+@media (min-width: 900px) { .case-big h2 { font-size: clamp(2rem, 3.4vw, 3.4rem); overflow-wrap: anywhere; } }
