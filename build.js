@@ -249,7 +249,7 @@ ${h.hero.image ? `      <img src="${esc(h.hero.image)}" alt="" fetchpriority="hi
         <h1>
 ${lines}
         </h1>
-        <div class="cover-foot">
+${(h.hero.keywords || []).length ? `        <p class="hero-keys">${h.hero.keywords.map(k => `<span>${esc(k)}</span>`).join(' ')}</p>\n` : ''}        <div class="cover-foot">
           <p>${esc(h.hero.intro)}</p>
           <a class="btn" href="${urlFor(lang, 'contact')}">${esc(h.hero.button)}</a>
         </div>

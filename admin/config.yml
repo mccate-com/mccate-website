@@ -34,6 +34,7 @@ collections:
                 widget: list
                 field: { label: Line, name: line, widget: string }
               - { label: Intro text, name: intro, widget: text }
+              - { label: "Three words in red under the title", name: keywords, widget: list, required: false, field: { label: Word, name: word, widget: string } }
               - { label: Button text, name: button, widget: string }
               - { label: Background photo, name: image, widget: image, required: false }
           - { label: Statement, name: statement, widget: text }
@@ -253,6 +254,7 @@ collections:
                 widget: list
                 field: { label: Line, name: line, widget: string }
               - { label: Intro text, name: intro, widget: text }
+              - { label: "Three words in red under the title", name: keywords, widget: list, required: false, field: { label: Word, name: word, widget: string } }
               - { label: Button text, name: button, widget: string }
               - { label: Background photo, name: image, widget: image, required: false }
           - { label: Statement, name: statement, widget: text }
@@ -472,6 +474,7 @@ collections:
                 widget: list
                 field: { label: Line, name: line, widget: string }
               - { label: Intro text, name: intro, widget: text }
+              - { label: "Three words in red under the title", name: keywords, widget: list, required: false, field: { label: Word, name: word, widget: string } }
               - { label: Button text, name: button, widget: string }
               - { label: Background photo, name: image, widget: image, required: false }
           - { label: Statement, name: statement, widget: text }
